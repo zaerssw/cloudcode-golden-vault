@@ -1,30 +1,39 @@
-# CloudCode Golden Vault v2
+# CloudCode Golden Vault 2.1.0
 
-Compact, verified, **universal** Roblox Studio reference cards for CloudCode AI agents (**56 cards**, strictly **<= 3,200 bytes** each so free-tier LLM providers never overflow or hit HTTP 502).
+78 focused Roblox development cards across 9 categories. The Markdown cards total 198.17 KiB. Each fits within 3,200 UTF-8 bytes. Index files and helper code are separate. The size cap controls retrieval cost. A provider can still limit or reject a request.
 
-v2 expands beyond single-preset recipes into **generalized design methodology** so AI models can build *unseen* VFX, creatures, vehicles, non-R15 animations, UI systems, NPC AI, and secure game economies from first principles.
+## Retrieve a small context
 
-## Categories (9)
+1. Add https://github.com/zaerssw/cloudcode-golden-vault to CloudCode's cloudVaultUrls. Refresh the index after an update.
+2. Search with short terms from the paths below. For an index-aware client, rank titles, keywords and summaries locally. Read one relevant card, then add a second only for a missing constraint. Avoid injecting the full manifest or a whole category.
+3. For an unfamiliar subject choose the closest general method and state assumptions. Use only styles requested or supported by the brief.
 
-- `vfx/` (15) — principles, 11 core archetypes + **universal composer**, **element/color math**, **flipbook & mobile optimization**
-- `animation/` (10) — easing/R15 signs, locomotion/combat + **universal motion design**, **quadruped/dragon/boss rigs**, **procedural IK & springs**
-- `sfx/` (6) — layering, combat/magic/explosion/spatial + **modern modular Audio API (`AudioPlayer → Wire → AudioEmitter`)**
-- `modelling/` (7) — silhouette/greatsword/props/organic + **form decomposition**, **creatures & vehicles**, **welds/PBR/rotated grounding**
-- `building/` (4) — modular grids, real materials/palettes, interior framing + **universal level topology & flow**
-- `map_lighting/` (4) — golden day, night cyber, dark fantasy (`LightingStyle`), Q10 mobile budgets
-- `scripting/` (4) — typed ModuleScripts, 2026 API guardrails, cleanup/Native/Parallel Luau, 4-gate self-check loop
-- `ui/` (3) — **design tokens**, **HUD/inventory/safe-area layouts**, **motion & feedback**
-- `ai_gameplay/` (3) — **NPC FSM & Pathfinding**, **server-authoritative combat/hitboxes**, **ProfileStore economy security**
-- `INDEX.json` — machine-readable manifest (version, category subtotals, bytes, SHA-256, keywords, summary)
-- `SOURCES.md` — 47 host-verified Roblox Creator Docs, DevForum & GitHub URLs
-- `tools/HelperKit.luau` — hardened type-safe Roblox builder/VFX/audio helper module
+| Category | Cards | Topics |
+|---|---:|---|
+| vfx | 16 | Layered effects, flipbooks and Niagara transfer |
+| animation | 11 | R15, procedural rigs and marker synchronization |
+| sfx | 7 | Spatial audio, mixing and adaptive music |
+| modelling | 12 | Props, creatures, reference matching, wheel alignment, foliage and R6 fit |
+| building | 6 | Architecture, wayfinding and generated map validation |
+| map_lighting | 4 | Lighting presets, biomes and performance |
+| scripting | 5 | Luau, module startup, cleanup and diagnostics |
+| ui | 13 | Visual direction, HUDs, shops, navigation, localization and optional Stud UI |
+| ai_gameplay | 4 | NPCs, combat, economy and onboarding |
 
-## Zero-Download Cloud Hosting (0 MB Local Footprint)
+## Example lookups
 
-Verified against `Source/internal/cloudvault/github.go`:
+| Need | Search | First card |
+|---|---|---|
+| Improve a generic screen | ui visual design | ui 04 |
+| Chunky simulator treatment | studui | ui 05 |
+| Store with pending purchases | shop | ui 06 |
+| Match overlay | pvp hud | ui 07 |
+| Inventory thumbnails | inventory icon | ui 11 |
+| Different tree crowns | leaf orientation | modelling 11 |
+| Replay a broken dungeon | procedural map | building 06 |
+| Sync a footstep | animation marker | animation 11 |
+| Crossfade a soundtrack | adaptive music | sfx 07 |
 
-1. Public GitHub URL: `https://github.com/zaerssw/cloudcode-golden-vault`
-2. Add it to `cloudVaultUrls` in CloudCode settings (do **not** use `raw.githubusercontent.com` directly; `ParseGitHubURL` requires `github.com`).
-3. **v2 upgrade:** `github.go` now automatically falls back to `raw.githubusercontent.com/<owner>/<repo>/<branch>/INDEX.json` when `api.github.com` hits HTTP `403`/`429` rate limits, so the entire 56-card vault indexes and streams reliably even without `GITHUB_TOKEN`.
+Search for `studui` as one word in Smart Retrieval. The shorter term `stud` also matches Studio filenames. Stud UI is opt-in. The linked library is optional. No external assets or scripts are automatically installed. The general UI entry point is [UI art direction](ui/04_ui_visual_design_style_reference.md).
 
-Also natively supported in `cloudVaultUrls`: public **pCloud**, **MEGA.nz**, and **Google Drive** links.
+[INDEX.json](INDEX.json) lists paths, sizes, checksums, keywords and summaries. [SOURCES.md](SOURCES.md) maps the expansion to source revisions. The hosted repository also includes tools/HelperKit.luau.

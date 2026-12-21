@@ -1,6 +1,6 @@
 # Golden Vault External Sources
 
-Host-verified, browser-visited references backing the CloudCode Golden Vault cards.
+Reference material for the Golden Vault cards. The final section maps new topics to pinned source revisions.
 
 ## VFX & Animation (Researcher #1)
 
@@ -88,3 +88,13 @@ Host-verified, browser-visited references backing the CloudCode Golden Vault car
 - `https://github.com/fuandy51/procedural-models`
 - `https://github.com/MrChickenRocket/sdf-procedural-toolkit`
 - `https://github.com/gcmodev/robloxcitygenerator`
+
+## General expansion · 2.1
+
+These are original, compact implementation notes. The links identify the specific public snapshots consulted. No source packages, third-party scripts, icon IDs, images, meshes or audio files are bundled with the expansion. Refer to the original repositories for individual license terms.
+
+- [Yoru Skills](https://github.com/yorusd1/yoruskills/tree/58bdfeceefdf5b20ab29583d4c7433346dda11e2/skills) — reference-modeling informs modelling 09, vehicle informs modelling 10, environment-artist and lowpoly-tree-generation inform the problem addressed by modelling 11, blender-character-workflow informs modelling 12, niagara-to-roblox informs VFX 16. The leaf orientation construction is an independent solution. See [component licenses](https://github.com/yorusd1/yoruskills/tree/58bdfeceefdf5b20ab29583d4c7433346dda11e2/LICENSE.md).
+- [StudUI by archieharris0n](https://github.com/archieharris0n/StudUI-Roblox-Skill/tree/d543f3bb757f05cb37837c3c477d9eb88d36e1f8/references) — UI 05 only. See design-rules.md, api.md and gotchas.md for the library's optional behavior. The card's grid function stands alone. The library and its icon collection are separate dependencies.
+- [Roblox Development Academy](https://github.com/Raizel10123/AI/tree/32f18ddde8dcaebcd93715665eef7e22e72fb0cb/Roblox-Development-Academy/docs) — R6 character pipeline and UV guidance for modelling 12.
+- [Vanta UI notes](https://github.com/Raizel10123/AI/tree/32f18ddde8dcaebcd93715665eef7e22e72fb0cb/Vanta%20Obsidian%20Vault/01%20UI) — UI 04 and 06–13 draw on reference measurement, genre treatments, store state tests, match HUDs, gamepad navigation, dynamic localization, CanvasGroup, rendered icons and tower inspectors.
+- [Vanta development notes](https://github.com/Raizel10123/AI/tree/32f18ddde8dcaebcd93715665eef7e22e72fb0cb/Vanta%20Obsidian%20Vault) — animation 11 uses the event marker topic (03), building 06 covers procedural generation and seed validation (06), scripting 05 covers module startup (07), SFX 07 covers adaptive music (09), UI 12 and gameplay 04 cover reward feedback and onboarding (10).

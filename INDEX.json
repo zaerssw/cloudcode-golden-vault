@@ -1,50 +1,238 @@
 {
   "name": "CloudCode Golden Vault",
-  "version": "2.0.3",
-  "card_count": 58,
-  "total_bytes": 171939,
-  "total_kb": 167.91,
+  "version": "2.1.0",
+  "card_count": 78,
+  "total_bytes": 202930,
+  "total_kb": 198.17,
   "max_card_bytes": 3196,
   "categories": {
     "vfx": {
-      "count": 15,
-      "bytes": 44880
+      "count": 16,
+      "bytes": 46424
     },
     "animation": {
-      "count": 10,
-      "bytes": 29365
+      "count": 11,
+      "bytes": 30896
     },
     "sfx": {
-      "count": 6,
-      "bytes": 18096
+      "count": 7,
+      "bytes": 19499
     },
     "modelling": {
-      "count": 8,
-      "bytes": 23799
+      "count": 12,
+      "bytes": 29928
     },
     "building": {
-      "count": 5,
-      "bytes": 14779
+      "count": 6,
+      "bytes": 16186
     },
     "map_lighting": {
       "count": 4,
       "bytes": 11268
     },
     "scripting": {
-      "count": 4,
-      "bytes": 11236
+      "count": 5,
+      "bytes": 12659
     },
     "ui": {
-      "count": 3,
-      "bytes": 9122
+      "count": 13,
+      "bytes": 25294
     },
     "ai_gameplay": {
-      "count": 3,
-      "bytes": 9394
+      "count": 4,
+      "bytes": 10776
     }
   },
   "helper_module": "tools/HelperKit.luau",
   "cards": [
+    {
+      "path": "ui/01_ui_design_system_tokens.md",
+      "category": "ui",
+      "title": "UI Design System & Tokens",
+      "bytes": 3147,
+      "sha256": "2ec591a9da50bd15eeb612b9dabf39fa9edc4338da559cc366eead444c610449",
+      "keywords": [
+        "design",
+        "system",
+        "tokens",
+        "ui"
+      ],
+      "summary": "Build resolution-independent Roblox UI from shared tokens, constraints, and safe-area rules instead of hardcoded pixel boxes."
+    },
+    {
+      "path": "ui/02_ui_hud_inventory_layout.md",
+      "category": "ui",
+      "title": "UI HUD, Inventory & Modal Layouts",
+      "bytes": 2855,
+      "sha256": "499c2f6e0741cc050ddba7fdd753e5836a68debd16ce263f7eb01ac7a57706e1",
+      "keywords": [
+        "hud",
+        "inventory",
+        "layout",
+        "ui"
+      ],
+      "summary": "Reusable container hierarchies for status bars, hotbars, slot grids, and modals with mobile touch and gamepad focus hygiene."
+    },
+    {
+      "path": "ui/03_ui_motion_feedback.md",
+      "category": "ui",
+      "title": "UI Motion, Feedback & Cleanup",
+      "bytes": 3120,
+      "sha256": "d112877113437b6fe3029e1a3effd3c8e33cea327a87111e3a631643ad1bc8b2",
+      "keywords": [
+        "feedback",
+        "motion",
+        "ui"
+      ],
+      "summary": "Fast, predictable micro-interactions make Roblox interfaces feel responsive without blocking input or leaking tweens."
+    },
+    {
+      "path": "ui/04_ui_visual_design_style_reference.md",
+      "category": "ui",
+      "title": "UI art direction and reference measurement",
+      "bytes": 1794,
+      "sha256": "233fa6824d2ac7e10e2f575fc07efe0bd3de98ddba8acfa58a5d92ed968b6a61",
+      "keywords": [
+        "design",
+        "reference",
+        "style",
+        "ui",
+        "visual"
+      ],
+      "summary": "Start here when the brief is vague or the interface feels generic. Identify the player's next decision, the information needed to make it, and what must sta"
+    },
+    {
+      "path": "ui/05_stud_ui_studui_simulator_slab.md",
+      "category": "ui",
+      "title": "Stud UI for chunky simulator windows",
+      "bytes": 1753,
+      "sha256": "9d147b350134b684d5231e4b5f8625c6f8aa7a2973445a16d915a965290ea4fd",
+      "keywords": [
+        "simulator",
+        "slab",
+        "stud",
+        "studui",
+        "ui"
+      ],
+      "summary": "Use for explicit StudUI, studded toy panels or a chunky simulator reference. Leave unrelated HUDs alone. Check whether the project already includes StudUI. "
+    },
+    {
+      "path": "ui/06_ui_shop_store_catalog_purchase.md",
+      "category": "ui",
+      "title": "Shop UI with a stable purchase state",
+      "bytes": 1765,
+      "sha256": "ff0c165cc4d1163aa73e57249b37c8bbeb36dc762a177dc932ab0b7505a100fd",
+      "keywords": [
+        "catalog",
+        "purchase",
+        "shop",
+        "store",
+        "ui"
+      ],
+      "summary": "For a store, pet index or equipment catalog. Start with the selection and price relationship. Give the primary action a fixed home even while items load."
+    },
+    {
+      "path": "ui/07_ui_pvp_combat_fps_hud.md",
+      "category": "ui",
+      "title": "Combat HUD for melee PvP and FPS rounds",
+      "bytes": 1616,
+      "sha256": "0e3a2cd490c262e8371bbcc5a3fb06b068cf47861c1f5141eeecb41514c04ba5",
+      "keywords": [
+        "combat",
+        "fps",
+        "hud",
+        "pvp",
+        "ui"
+      ],
+      "summary": "Use for a fight where players must track a target while reading health, action readiness and round state. Design around the camera's focal area."
+    },
+    {
+      "path": "ui/08_ui_gamepad_focus_navigation.md",
+      "category": "ui",
+      "title": "Gamepad focus recovery for dynamic lists",
+      "bytes": 1637,
+      "sha256": "4f12d083b8fea87fb8c326c9a0b59ad2120a630647afe7efe683ce9befa78fa5",
+      "keywords": [
+        "focus",
+        "gamepad",
+        "navigation",
+        "ui"
+      ],
+      "summary": "Use when a player loses selection after filtering, scrolling, a modal or an input change. Treat focus as a stable item ID plus a region, independent of the "
+    },
+    {
+      "path": "ui/09_ui_localization_text_overflow.md",
+      "category": "ui",
+      "title": "Localized labels and text overflow",
+      "bytes": 1681,
+      "sha256": "86f8fea53a3fc9c51edc74f25d352780073eb299852c8c9d4b8240eb5865731f",
+      "keywords": [
+        "localization",
+        "overflow",
+        "text",
+        "ui"
+      ],
+      "summary": "Use when translating dynamic UI, fitting long labels or preventing a counter from moving its neighbors."
+    },
+    {
+      "path": "ui/10_ui_canvasgroup_clipping_performance.md",
+      "category": "ui",
+      "title": "CanvasGroup clipping, fades and cost",
+      "bytes": 1530,
+      "sha256": "c848af6c3c085e89e8bee81174fed4a688ad57cbea4b818e717ddaedfe56de1c",
+      "keywords": [
+        "canvasgroup",
+        "clipping",
+        "performance",
+        "ui"
+      ],
+      "summary": "Use when a rounded panel leaks art, a fade darkens overlapping children or an invisible menu still absorbs clicks."
+    },
+    {
+      "path": "ui/11_ui_inventory_icon_thumbnail_render.md",
+      "category": "ui",
+      "title": "Inventory icons from 3D assets",
+      "bytes": 1549,
+      "sha256": "4ccb3d5891d7642286d4d66ef2c17f2a506b634d7916425623752e517f7101c2",
+      "keywords": [
+        "icon",
+        "inventory",
+        "render",
+        "thumbnail",
+        "ui"
+      ],
+      "summary": "Use for shop thumbnails, gear previews and collectible cards. Work from project assets the creator can use. Preserve the object's distinguishing shape at th"
+    },
+    {
+      "path": "ui/12_ui_reward_popup_loot_reveal.md",
+      "category": "ui",
+      "title": "Reward reveals and stacked number popups",
+      "bytes": 1366,
+      "sha256": "28558fb90c5aedcbe000d3d3ebe159e2140dd304173419e68822b0865e04cc3f",
+      "keywords": [
+        "loot",
+        "popup",
+        "reveal",
+        "reward",
+        "ui"
+      ],
+      "summary": "Use after a confirmed reward, pickup or match result. Keep the authoritative total, transient gain and optional celebration independent."
+    },
+    {
+      "path": "ui/13_ui_tower_defense_upgrade_inspector.md",
+      "category": "ui",
+      "title": "Tower defense upgrade inspector",
+      "bytes": 1481,
+      "sha256": "729fda7f1156e289edb16e3d0a74102142f1517a3ddadb957587c84381debf55",
+      "keywords": [
+        "defense",
+        "inspector",
+        "tower",
+        "ui",
+        "upgrade"
+      ],
+      "summary": "Use when players select a placed tower, compare upgrades and change targets without losing sight of the lane."
+    },
     {
       "path": "vfx/01_vfx_principles.md",
       "category": "vfx",
@@ -251,6 +439,21 @@
       "summary": "Keep combat and ultimates at 60 FPS on desktop and mobile by honoring particle caps, flipbook padding, `Highlight` slots, and client-side replication."
     },
     {
+      "path": "vfx/16_niagara_roblox_vfx_layer_transfer.md",
+      "category": "vfx",
+      "title": "Transferring layered effects from Niagara to Roblox",
+      "bytes": 1544,
+      "sha256": "5bfc5f08c42897aa7fa79858c0b51e489c5f848add5f0f244653c9489d43700f",
+      "keywords": [
+        "layer",
+        "niagara",
+        "roblox",
+        "transfer",
+        "vfx"
+      ],
+      "summary": "Use for a creator-owned effect or permitted reference. Reconstruct the visible behavior of each layer. An engine-specific shader graph cannot run directly i"
+    },
+    {
       "path": "animation/01_anim_principles_easing.md",
       "category": "animation",
       "title": "Animation Principles & Roblox Easing Curves",
@@ -392,6 +595,21 @@
       "summary": "Add alive, responsive secondary motion—breathing, landing squash, weapon sway, camera recoil, banking lean, head tracking, and ground planting—on top of any key"
     },
     {
+      "path": "animation/11_animation_marker_vfx_sound_sync.md",
+      "category": "animation",
+      "title": "Animation marker synchronization and cancellation",
+      "bytes": 1531,
+      "sha256": "70cb21e62995e9838e57c17fc6cc9ced426ad6218fdc1f1a316d2cf326896909",
+      "keywords": [
+        "animation",
+        "marker",
+        "sound",
+        "sync",
+        "vfx"
+      ],
+      "summary": "Use when a swing, footstep, reload or spell cue drifts as playback speed changes. Bind cosmetic cues to authored markers on the actual track."
+    },
+    {
       "path": "sfx/01_sfx_principles_layering.md",
       "category": "sfx",
       "title": "SFX Principles, Layering & Mixing (`Sound` / `SoundGroup`)",
@@ -474,6 +692,21 @@
         "universal"
       ],
       "summary": "Use Roblox's modular Audio API for all new audio graphs. Legacy `Sound` and `SoundGroup` are discouraged for new systems (keep `HelperKit.spatialSound` only for"
+    },
+    {
+      "path": "sfx/07_adaptive_music_stingers_transition.md",
+      "category": "sfx",
+      "title": "Adaptive music transitions and stingers",
+      "bytes": 1403,
+      "sha256": "e18ea2c72ee4a2a7e9554be28724c17635f00f43bd5b76fb11f8190c7756cdb7",
+      "keywords": [
+        "adaptive",
+        "music",
+        "sfx",
+        "stingers",
+        "transition"
+      ],
+      "summary": "Use for lobby, exploration, tension and result music. Give continuous states and one-time events different playback rules."
     },
     {
       "path": "modelling/01_silhouette_proportions.md",
@@ -589,6 +822,69 @@
       "summary": "Eliminate blocky slabs, toothpick blades, and disconnected floating handles on **every** weapon, tool, relic, or hard-surface prop."
     },
     {
+      "path": "modelling/09_reference_modeling_silhouette_measurement.md",
+      "category": "modelling",
+      "title": "Reference modeling with measurable silhouettes",
+      "bytes": 1475,
+      "sha256": "2a89ee710ce7328204d86a5723ba5378482f0f4c1adb55c1f48397f6c79a572c",
+      "keywords": [
+        "measurement",
+        "modeling",
+        "modelling",
+        "reference",
+        "silhouette"
+      ],
+      "summary": "Use when a mesh resembles the wrong object or a reference match keeps drifting. Define the target with landmarks before adding surface detail."
+    },
+    {
+      "path": "modelling/10_vehicle_rover_wheels_axle_contact.md",
+      "category": "modelling",
+      "title": "Vehicle wheel and axle contact audit",
+      "bytes": 1542,
+      "sha256": "530428f86277652ae56a922eaee3be0327f08e30e6b5d8044611ba1af6e409e6",
+      "keywords": [
+        "axle",
+        "contact",
+        "modelling",
+        "rover",
+        "vehicle",
+        "wheels"
+      ],
+      "summary": "Use after vehicle blockout, especially when wheels float, overlap or point forward. Work in chassis-local coordinates. Assume Y up and travel along negative"
+    },
+    {
+      "path": "modelling/11_tree_foliage_leaf_branch_orientation.md",
+      "category": "modelling",
+      "title": "Foliage orientation for distinct tree species",
+      "bytes": 1603,
+      "sha256": "821826bf4c17c8a3dbeb9ec76b2eaffd3929a1ec88f6bf8b1b00279048234105",
+      "keywords": [
+        "branch",
+        "foliage",
+        "leaf",
+        "modelling",
+        "orientation",
+        "tree"
+      ],
+      "summary": "Use when leaves all face up, crowns repeat or branches appear detached. Start with the growth habit, then build geometry along branch directions."
+    },
+    {
+      "path": "modelling/12_r6_character_clothing_rig_fit.md",
+      "category": "modelling",
+      "title": "R6 clothing and character fit checks",
+      "bytes": 1509,
+      "sha256": "b1aaff19c7e40131ada1b6dc2e5ca2e0b55090620902a92cb36e110018d0c9dd",
+      "keywords": [
+        "character",
+        "clothing",
+        "fit",
+        "modelling",
+        "r6",
+        "rig"
+      ],
+      "summary": "Use for a rigid R6 outfit, hair or armor that intersects limbs during play. Establish the target avatar's actual proportions and neutral pose. Preserve its "
+    },
+    {
       "path": "building/01_modular_grid_architecture.md",
       "category": "building",
       "title": "Modular Grid Architecture (Roblox Building)",
@@ -658,6 +954,22 @@
         "universal"
       ],
       "summary": "Never emit bare flat boxes! Apply **depth, overhang, rhythm, and grounding** on every building, shrine, tower, or sci-fi structure using native `Part` / `WedgeP"
+    },
+    {
+      "path": "building/06_procedural_map_generation_seed_validation.md",
+      "category": "building",
+      "title": "Procedural maps with repeatable seeds and reachable objectives",
+      "bytes": 1407,
+      "sha256": "c2b5aaaabe2f36860f21cc7b3c70cc46860927e9f4a1875b9a13237d2694d5f8",
+      "keywords": [
+        "building",
+        "generation",
+        "map",
+        "procedural",
+        "seed",
+        "validation"
+      ],
+      "summary": "Use for generated rooms, obstacle courses, dungeons or terrain routes. Define a playable contract before scattering details."
     },
     {
       "path": "map_lighting/01_lighting_golden_day.md",
@@ -773,45 +1085,19 @@
       "summary": "Run this fast, repeatable 4-gate check immediately after generating any Roblox build or script—before handing it to the user or finishing a turn."
     },
     {
-      "path": "ui/01_ui_design_system_tokens.md",
-      "category": "ui",
-      "title": "UI Design System & Tokens",
-      "bytes": 3147,
-      "sha256": "2ec591a9da50bd15eeb612b9dabf39fa9edc4338da559cc366eead444c610449",
+      "path": "scripting/05_module_startup_dependency_lifecycle.md",
+      "category": "scripting",
+      "title": "Module startup, readiness and teardown",
+      "bytes": 1423,
+      "sha256": "52335f9d0ac02a77851d50cc3cf0d17c348e3f517a47396c8842022b2ad9486d",
       "keywords": [
-        "design",
-        "system",
-        "tokens",
-        "ui"
+        "dependency",
+        "lifecycle",
+        "module",
+        "scripting",
+        "startup"
       ],
-      "summary": "Build resolution-independent Roblox UI from shared tokens, constraints, and safe-area rules instead of hardcoded pixel boxes."
-    },
-    {
-      "path": "ui/02_ui_hud_inventory_layout.md",
-      "category": "ui",
-      "title": "UI HUD, Inventory & Modal Layouts",
-      "bytes": 2855,
-      "sha256": "499c2f6e0741cc050ddba7fdd753e5836a68debd16ce263f7eb01ac7a57706e1",
-      "keywords": [
-        "hud",
-        "inventory",
-        "layout",
-        "ui"
-      ],
-      "summary": "Reusable container hierarchies for status bars, hotbars, slot grids, and modals with mobile touch and gamepad focus hygiene."
-    },
-    {
-      "path": "ui/03_ui_motion_feedback.md",
-      "category": "ui",
-      "title": "UI Motion, Feedback & Cleanup",
-      "bytes": 3120,
-      "sha256": "d112877113437b6fe3029e1a3effd3c8e33cea327a87111e3a631643ad1bc8b2",
-      "keywords": [
-        "feedback",
-        "motion",
-        "ui"
-      ],
-      "summary": "Fast, predictable micro-interactions make Roblox interfaces feel responsive without blocking input or leaking tweens."
+      "summary": "Use for intermittent startup hangs, duplicate listeners or a client that joins before the game is ready."
     },
     {
       "path": "ai_gameplay/01_npc_fsm_pathfinding.md",
@@ -854,6 +1140,21 @@
         "security"
       ],
       "summary": "Prevent dupes, data loss, and exploiters with session-locked persistence, server-only catalogs, and strict remote validation."
+    },
+    {
+      "path": "ai_gameplay/04_onboarding_tutorial_milestone_progress.md",
+      "category": "ai_gameplay",
+      "title": "First-session onboarding and recoverable milestones",
+      "bytes": 1382,
+      "sha256": "6f78958c833630e98d3b6141ba4e8b7b66e16e2bc5d7a3582a4b208bcd14a917",
+      "keywords": [
+        "ai_gameplay",
+        "milestone",
+        "onboarding",
+        "progress",
+        "tutorial"
+      ],
+      "summary": "Use for tutorial flows, early quests or a confusing first minute. Decide what action should make a new player want to repeat the loop."
     }
   ]
 }
