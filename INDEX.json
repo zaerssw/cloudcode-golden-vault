@@ -1,0 +1,859 @@
+{
+  "name": "CloudCode Golden Vault",
+  "version": "2.0.3",
+  "card_count": 58,
+  "total_bytes": 171939,
+  "total_kb": 167.91,
+  "max_card_bytes": 3196,
+  "categories": {
+    "vfx": {
+      "count": 15,
+      "bytes": 44880
+    },
+    "animation": {
+      "count": 10,
+      "bytes": 29365
+    },
+    "sfx": {
+      "count": 6,
+      "bytes": 18096
+    },
+    "modelling": {
+      "count": 8,
+      "bytes": 23799
+    },
+    "building": {
+      "count": 5,
+      "bytes": 14779
+    },
+    "map_lighting": {
+      "count": 4,
+      "bytes": 11268
+    },
+    "scripting": {
+      "count": 4,
+      "bytes": 11236
+    },
+    "ui": {
+      "count": 3,
+      "bytes": 9122
+    },
+    "ai_gameplay": {
+      "count": 3,
+      "bytes": 9394
+    }
+  },
+  "helper_module": "tools/HelperKit.luau",
+  "cards": [
+    {
+      "path": "vfx/01_vfx_principles.md",
+      "category": "vfx",
+      "title": "VFX Principles & Budgets",
+      "bytes": 2855,
+      "sha256": "520c275029bc1032d868d6d44c00aa3b49fdc39e8a9ade35b354b710815ce385",
+      "keywords": [
+        "principles",
+        "vfx"
+      ],
+      "summary": "Foundation for every Roblox VFX asset. Layer translucent emitters, beams, trails, and brief highlights—never solid opaque neon shapes. Replicate VFX via `FireAl"
+    },
+    {
+      "path": "vfx/02_black_hole_singularity.md",
+      "category": "vfx",
+      "title": "Black Hole Singularity",
+      "bytes": 3098,
+      "sha256": "30ef8a9a9296d617bad4340a26122983cfb673030019fe379fef16a604e427ef",
+      "keywords": [
+        "black",
+        "hole",
+        "singularity",
+        "vfx"
+      ],
+      "summary": "Gravity wells, void bosses, portal collapses. ZERO solid neon cylinders: matte black sphere + white-gold `Highlight` rim + flat `VelocityPerpendicular` swirl + "
+    },
+    {
+      "path": "vfx/03_sword_slash_arc.md",
+      "category": "vfx",
+      "title": "Sword Slash Arc",
+      "bytes": 3088,
+      "sha256": "9485dc906a7793b4a74eba7232819b8f00d82e2027ade00a8fdb543e79c80deb",
+      "keywords": [
+        "arc",
+        "slash",
+        "sword",
+        "vfx"
+      ],
+      "summary": "Melee swings, katana dashes, combo finishers. Pair a live blade `Trail` (`WidthScale` taper) with a curved `Beam` smear, tangent sparks, impact pop, and wind wh"
+    },
+    {
+      "path": "vfx/04_hit_impact_burst.md",
+      "category": "vfx",
+      "title": "Hit Impact Burst",
+      "bytes": 2855,
+      "sha256": "db5930b46c32e7784cb710c25979fb93794337bc1a8561da47be1930e46ed3b2",
+      "keywords": [
+        "burst",
+        "hit",
+        "impact",
+        "vfx"
+      ],
+      "summary": "Melee hits, projectiles, parries, slam contacts. Keep duration snappy (`0.18–0.38s`) so combat reads cleanly."
+    },
+    {
+      "path": "vfx/05_explosion_shockwave.md",
+      "category": "vfx",
+      "title": "Explosion & Shockwave (3-Stage)",
+      "bytes": 3145,
+      "sha256": "71e727e161d01f3fbb2f6b7e12987b94ba7b4e1563fa7bed37a66d400284a01d",
+      "keywords": [
+        "explosion",
+        "shockwave",
+        "vfx"
+      ],
+      "summary": "Bombs, slams, meteors: **Anticipation** (0–.08s pinch) -> **Peak** (.08–.32s flash/ring/`trauma=.75`) -> **Dissipation** (.32–2.2s smoke/sparks)."
+    },
+    {
+      "path": "vfx/06_aura_powerup.md",
+      "category": "vfx",
+      "title": "Aura & Power-Up",
+      "bytes": 3180,
+      "sha256": "dbd74c20e72cea63d47893b7873023631a9dd302645fd4f68174025a43ee2b54",
+      "keywords": [
+        "aura",
+        "powerup",
+        "vfx"
+      ],
+      "summary": "Buffs, boss phases, charged ultimates. No solid opaque neon cylinders: layer rising wisps, flat foot ring, orbiting sparks, rim `Highlight`, and soft pulsing `P"
+    },
+    {
+      "path": "vfx/07_lightning_strike.md",
+      "category": "vfx",
+      "title": "Lightning Strike",
+      "bytes": 3194,
+      "sha256": "196ff3ebc35065a5df5faa7aca6a4b74a9fe1dbff782f64cc400366985e42b37",
+      "keywords": [
+        "lightning",
+        "strike",
+        "vfx"
+      ],
+      "summary": "Thunder smites, electric ults, chain bolts: multi-segment `Beam` + vertical pillar + ground ring/scorch + sparks + `PointLight` pulse."
+    },
+    {
+      "path": "vfx/08_fire_and_embers.md",
+      "category": "vfx",
+      "title": "Fire & Embers (3-Layer Flame)",
+      "bytes": 2788,
+      "sha256": "efd58c17198c88397f62d70aa4ca955a6b4879fc2a458bfc63823718b47d7c41",
+      "keywords": [
+        "and",
+        "embers",
+        "fire",
+        "vfx"
+      ],
+      "summary": "Torches, campfires, burning props, dragon breath tails. **3-layer stack**: white-yellow core, orange mid body, dark smoke + upward embers + 1 soft flicker `Poin"
+    },
+    {
+      "path": "vfx/09_ice_and_frost.md",
+      "category": "vfx",
+      "title": "Ice & Frost Burst",
+      "bytes": 3196,
+      "sha256": "5ef57d25b48006a12250eab8e42f8e8d572213a574f426471e3d6e87fa3ca1d4",
+      "keywords": [
+        "and",
+        "frost",
+        "ice",
+        "vfx"
+      ],
+      "summary": "Cryo spells, freeze procs, glacier slams. Pair `Ice` `WedgePart` shards with cold ground mist, frost ring, brittle sparkles, and cyan `Highlight`."
+    },
+    {
+      "path": "vfx/10_water_splash_ripple.md",
+      "category": "vfx",
+      "title": "Water Splash & Surface Ripple",
+      "bytes": 3001,
+      "sha256": "4ddbfd1b7fdbfdca0fd48ee590bd0c3a5580bf15474368d1a6848280b3b3bf6f",
+      "keywords": [
+        "ripple",
+        "splash",
+        "vfx",
+        "water"
+      ],
+      "summary": "Dives, waterfall bases, hydro spells, water impacts. Layer translucent light-cyan **foam mist**, gravity-arced **droplets**, staggered flat **surface ripples** "
+    },
+    {
+      "path": "vfx/11_energy_beam_laser.md",
+      "category": "vfx",
+      "title": "Energy Beam / Laser",
+      "bytes": 3084,
+      "sha256": "32b322ee921de64a9c5cb84bc6d8c9fff59a2c0835ba710e0f0cc1d4797ecc19",
+      "keywords": [
+        "beam",
+        "energy",
+        "laser",
+        "vfx"
+      ],
+      "summary": "Railguns, lasers, charged beam ultimates. Stack a white-hot **core `Beam`** inside a scrolling **outer sheath `Beam`**, capped with muzzle flare and target spar"
+    },
+    {
+      "path": "vfx/12_camera_juice_hitstop.md",
+      "category": "vfx",
+      "title": "Camera Juice, Hitstop & Post Flash",
+      "bytes": 2777,
+      "sha256": "93d3b649154ad286c1b5413a4a96032246de8d7747527aab0841a870929964e4",
+      "keywords": [
+        "camera",
+        "hitstop",
+        "juice",
+        "vfx"
+      ],
+      "summary": "Client-only polish on hits, parries, explosions, ultimates. Prefer `Sleitnick/RbxUtil` (`Shake` + `Spring`) over unmaintained legacy `RbxCameraShaker`. For 3D d"
+    },
+    {
+      "path": "vfx/13_universal_vfx_composer.md",
+      "category": "vfx",
+      "title": "Universal VFX Composer",
+      "bytes": 3014,
+      "sha256": "c28d11979a69221e6566c9a299c3ed9c1dddde4a5b3a888f8a56f6a85e3e5c7f",
+      "keywords": [
+        "composer",
+        "universal",
+        "vfx"
+      ],
+      "summary": "Design any Roblox VFX from scratch—spells, hits, dashes, or ultimates. **Never use solid opaque neon cylinders or spheres** as blasts; layer translucent emitter"
+    },
+    {
+      "path": "vfx/14_universal_textures_color_math.md",
+      "category": "vfx",
+      "title": "Universal Textures, HSV Ramps & Transparency Math",
+      "bytes": 3065,
+      "sha256": "f87a6e38aa6fc190e9b265dc5705ff3fbc793776725c34aa2508d575066ebdc2",
+      "keywords": [
+        "color",
+        "math",
+        "textures",
+        "universal",
+        "vfx"
+      ],
+      "summary": "Pair verified built-in textures with HSV shifts and `NumberSequence` envelopes for any element. **Never invent `rbxassetid://` digits.**"
+    },
+    {
+      "path": "vfx/15_universal_flipbook_optimization.md",
+      "category": "vfx",
+      "title": "Universal Flipbooks, Caps & Client Optimization",
+      "bytes": 2540,
+      "sha256": "c94091eac95fdad08f8781279563da8c2a70f4bab4cd61d5df06692e5191dd63",
+      "keywords": [
+        "flipbook",
+        "optimization",
+        "universal",
+        "vfx"
+      ],
+      "summary": "Keep combat and ultimates at 60 FPS on desktop and mobile by honoring particle caps, flipbook padding, `Highlight` slots, and client-side replication."
+    },
+    {
+      "path": "animation/01_anim_principles_easing.md",
+      "category": "animation",
+      "title": "Animation Principles & Roblox Easing Curves",
+      "bytes": 2955,
+      "sha256": "99cf5090beefad196ce557d7b40ce9f6825ef8a2d1b7cc3d3cc98ca45224fefa",
+      "keywords": [
+        "anim",
+        "animation",
+        "easing",
+        "principles"
+      ],
+      "summary": "Core motion rules for weighty R15 `KeyframeSequence` / `CurveAnimation` clips. Timings: seconds (ms). Angles in companion cards: **DEGREES**."
+    },
+    {
+      "path": "animation/02_r15_joint_conventions.md",
+      "category": "animation",
+      "title": "R15 Joint Hierarchy & Rotation Signs",
+      "bytes": 2886,
+      "sha256": "ab54eeb24bb33081ba13c73c3ea399e44f339f49c06275baf91d25614cdf63cd",
+      "keywords": [
+        "animation",
+        "conventions",
+        "joint",
+        "r15"
+      ],
+      "summary": "All angles are **DEGREES** (never raw radians in JSON/tables). Convert inside Luau via `math.rad(deg)`."
+    },
+    {
+      "path": "animation/03_locomotion_idle_walk.md",
+      "category": "animation",
+      "title": "Locomotion: Idle & Grounded Walk (R15)",
+      "bytes": 2925,
+      "sha256": "5a897aecacffa3ca624012d137105cbf6e8885f49df3d1a9506b3cf259a3c322",
+      "keywords": [
+        "animation",
+        "idle",
+        "locomotion",
+        "walk"
+      ],
+      "summary": "Angles: **DEGREES** `[rx, ry, rz]`; `py`: pelvis studs. Knees `-X`, elbows `+X`, torso forward lean `-X`."
+    },
+    {
+      "path": "animation/04_sprint_cycle.md",
+      "category": "animation",
+      "title": "Athletic Sprint Cycle (`Loop = true`, `0.56s`)",
+      "bytes": 3058,
+      "sha256": "626ff9599a6c42af6b3db53d5dc4f55462b1252c06b0ec6e13c16324f0317eb4",
+      "keywords": [
+        "animation",
+        "cycle",
+        "sprint"
+      ],
+      "summary": "Aggressive forward drive, crisp flight phase (both feet airborne briefly), high knee lift, compact 90° elbow pump. All angles in **DEGREES** (`[rx, ry, rz]`), p"
+    },
+    {
+      "path": "animation/05_jump_fall_land.md",
+      "category": "animation",
+      "title": "Jump, Fall & Impact Landing (R15)",
+      "bytes": 2731,
+      "sha256": "5d81a4208993f8cfb9178490d5ae6b5c42f3a87081250083e24e6209708f2d28",
+      "keywords": [
+        "animation",
+        "fall",
+        "jump",
+        "land"
+      ],
+      "summary": "3 clips so fall duration adapts to drop height. Angles: **DEGREES** `[rx, ry, rz]`; `py`: studs. Knees `-X`, elbows `+X`, torso forward lean `-X`."
+    },
+    {
+      "path": "animation/06_combat_sword_combo.md",
+      "category": "animation",
+      "title": "3-Hit Combat Sword Combo (R15)",
+      "bytes": 3070,
+      "sha256": "a5bd8d4239c73fb33c79114695c79721ab93e2d4546f7665be46daa030fccfd1",
+      "keywords": [
+        "animation",
+        "combat",
+        "combo",
+        "sword"
+      ],
+      "summary": "Alternating arcs so follow-through feeds next windup. Angles: **DEGREES** `[rx, ry, rz]`, `Priority=Action2`, `Loop=false`. Knees `-X`, elbows `+X`, forward lea"
+    },
+    {
+      "path": "animation/07_heavy_parry_dash.md",
+      "category": "animation",
+      "title": "Heavy Slam, Crisp Parry & Directional Dash (R15)",
+      "bytes": 2777,
+      "sha256": "805f7d726856488c5607258898e482c7f76cf6e71bb5538255e3390575b17342",
+      "keywords": [
+        "animation",
+        "dash",
+        "heavy",
+        "parry"
+      ],
+      "summary": "Angles: **DEGREES** `[rx, ry, rz]`; `py`: studs. Knees `-X`, elbows `+X`, torso forward lean `-X`."
+    },
+    {
+      "path": "animation/08_universal_motion_design.md",
+      "category": "animation",
+      "title": "Universal Motion Design (Any Action or Genre)",
+      "bytes": 2962,
+      "sha256": "524f9600e87bfdde58374ef7107f71f7115e46dde407536b763397a3124ddf27",
+      "keywords": [
+        "animation",
+        "design",
+        "motion",
+        "universal"
+      ],
+      "summary": "Author readable, weighty animation for any rig or game genre—melee, shooters, sports, emotes, or creatures—before touching joint numbers."
+    },
+    {
+      "path": "animation/09_universal_rig_quadruped_boss.md",
+      "category": "animation",
+      "title": "Universal Non-R15 Rigs (Quadrupeds, Dragons, Bosses)",
+      "bytes": 3116,
+      "sha256": "b86282e2eaf1f359b4c4c8a9e5f338f8f6cd92344d61d24d33e68db5cb99ca97",
+      "keywords": [
+        "animation",
+        "boss",
+        "quadruped",
+        "rig",
+        "universal"
+      ],
+      "summary": "Animate any custom skeleton—wolves, horses, winged dragons, spiders, towering bosses, tails, chains, or FPS viewmodels—by layering phase-shifted FK waves over s"
+    },
+    {
+      "path": "animation/10_universal_procedural_ik_spring.md",
+      "category": "animation",
+      "title": "Universal Procedural Layer (Springs, Tilt, Look-At & IK)",
+      "bytes": 2885,
+      "sha256": "9ce8c9445d689c59990701a0173ca402757ad18b7da03e1a8213de65c84189d1",
+      "keywords": [
+        "animation",
+        "ik",
+        "procedural",
+        "spring",
+        "universal"
+      ],
+      "summary": "Add alive, responsive secondary motion—breathing, landing squash, weapon sway, camera recoil, banking lean, head tracking, and ground planting—on top of any key"
+    },
+    {
+      "path": "sfx/01_sfx_principles_layering.md",
+      "category": "sfx",
+      "title": "SFX Principles, Layering & Mixing (`Sound` / `SoundGroup`)",
+      "bytes": 3085,
+      "sha256": "a79759a60ec81215e185656d2ddaaa9e8849d62090585dc79b1f86e2438bc047",
+      "keywords": [
+        "layering",
+        "principles",
+        "sfx"
+      ],
+      "summary": "Build punchy, clutter-free Roblox audio without clipping or invented asset IDs."
+    },
+    {
+      "path": "sfx/02_combat_impacts_whooshes.md",
+      "category": "sfx",
+      "title": "Combat Impacts, Whooshes & Anti-Fatigue Pooling",
+      "bytes": 2951,
+      "sha256": "13ae3fb8e2bf43f9c263fc05c7b0172cb6a51f8e05c03be847e53a5d690a1fca",
+      "keywords": [
+        "combat",
+        "impacts",
+        "sfx",
+        "whooshes"
+      ],
+      "summary": "Keep fast melee/projectile fights crisp and non-repetitive using pitch jitter, velocity scaling, and round-robin `Sound` pools."
+    },
+    {
+      "path": "sfx/03_magic_energy_charge.md",
+      "category": "sfx",
+      "title": "Magic & Energy Charge Audio (Pitch Sweep + Release)",
+      "bytes": 2834,
+      "sha256": "3a9c5781d5169b767fbe94e4b3798ca8ef972fbb15ea8a2280cfbf5b7fec4d3e",
+      "keywords": [
+        "charge",
+        "energy",
+        "magic",
+        "sfx"
+      ],
+      "summary": "Build tension cleanly across windup → peak hold → explosive release using paired looping layers and a snappy transient."
+    },
+    {
+      "path": "sfx/04_explosions_rumble_layers.md",
+      "category": "sfx",
+      "title": "Explosions, Rumble Layers & Distance Delay",
+      "bytes": 3182,
+      "sha256": "eea94e9eca4780ce9f99e5a45e08eaf1747098390abd6fda9ca4e8df817ec15d",
+      "keywords": [
+        "explosions",
+        "layers",
+        "rumble",
+        "sfx"
+      ],
+      "summary": "Massive impacts feel huge when sub-bass weight, crackle transient, and debris tail are separated in time and attenuated realistically by distance."
+    },
+    {
+      "path": "sfx/05_ambience_ui_spatial.md",
+      "category": "sfx",
+      "title": "Ambience, UI Audio & Spatial `RollOff` Presets",
+      "bytes": 3070,
+      "sha256": "a0c7f357bc61b2e9652228820fa458f20d930e8a819fcfb6770ec06c869105dd",
+      "keywords": [
+        "ambience",
+        "sfx",
+        "spatial",
+        "ui"
+      ],
+      "summary": "Clean spatial attenuation, seamless ambient zone crossfades, and crisp zero-fatigue UI feedback."
+    },
+    {
+      "path": "sfx/06_universal_audio_api_modern.md",
+      "category": "sfx",
+      "title": "Modern Modular Audio API (Replacing Legacy `Sound`)",
+      "bytes": 2974,
+      "sha256": "97ab9a60f5ba5456cc278617b800e653cf686ff48613e0547f86f09f910b3f76",
+      "keywords": [
+        "api",
+        "audio",
+        "modern",
+        "sfx",
+        "universal"
+      ],
+      "summary": "Use Roblox's modular Audio API for all new audio graphs. Legacy `Sound` and `SoundGroup` are discouraged for new systems (keep `HelperKit.spatialSound` only for"
+    },
+    {
+      "path": "modelling/01_silhouette_proportions.md",
+      "category": "modelling",
+      "title": "Silhouette & Proportions (Roblox Modelling)",
+      "bytes": 2813,
+      "sha256": "92860e9fb42760c26ea2738d791cc537bfaf6ee8a3e6fb01c3a8dddd5532dab2",
+      "keywords": [
+        "modelling",
+        "proportions",
+        "silhouette"
+      ],
+      "summary": "Readable silhouettes beat high part counts. If a blacked-out outline of the model is unclear at 40 studs, fix the proportions before adding detail."
+    },
+    {
+      "path": "modelling/02_weapons_greatsword_recipe.md",
+      "category": "modelling",
+      "title": "Parametric Weapon Architecture (Hero / Villain / Katana / Heavy)",
+      "bytes": 3080,
+      "sha256": "ef27fba577800aff4c37274ebb15d480441c398c17456175af43711a332174c5",
+      "keywords": [
+        "greatsword",
+        "modelling",
+        "recipe",
+        "weapons"
+      ],
+      "summary": "Never copy-paste one hardcoded sword! Pick archetype ratios below so every weapon is unique. Build along **+Y** from pommel (`0`) to tip (`L`)."
+    },
+    {
+      "path": "modelling/03_props_pedestals_crates.md",
+      "category": "modelling",
+      "title": "Props: Pedestals, Crates, Barrels & Lanterns",
+      "bytes": 2766,
+      "sha256": "3413a3584ce7474a897b959842a50eaad77981352377e6989f8fe7d9a44a2452",
+      "keywords": [
+        "crates",
+        "modelling",
+        "pedestals",
+        "props"
+      ],
+      "summary": "Floating or sunken props break immersion immediately. Compute every stacked `Y` coordinate from `floorY`—never guess offsets."
+    },
+    {
+      "path": "modelling/04_organic_stylized_rules.md",
+      "category": "modelling",
+      "title": "Organic Stylized Rules (Rocks, Trees & Foliage)",
+      "bytes": 2924,
+      "sha256": "750d32071d8a5d586c2b2e6d8db178331836bb9019c2e61e1c9a43531fe033b0",
+      "keywords": [
+        "modelling",
+        "organic",
+        "rules",
+        "stylized"
+      ],
+      "summary": "Avoid boxy blobs, identical clones, and bare smooth spheres. Stylized nature reads via crisp facet planes, tapered silhouettes, and asymmetric clusters."
+    },
+    {
+      "path": "modelling/05_universal_form_decomposition.md",
+      "category": "modelling",
+      "title": "Universal Form Decomposition (Any 3D Object)",
+      "bytes": 2907,
+      "sha256": "4835e1a5090c01155fc8f922a72cf33174360ec16e5ff8625c010d396222b03e",
+      "keywords": [
+        "decomposition",
+        "form",
+        "modelling",
+        "universal"
+      ],
+      "summary": "Sculpt ANY unseen 3D asset (weapon, furniture, machine, prop, statue, gadget, architecture) by decomposing volume before detail."
+    },
+    {
+      "path": "modelling/06_universal_creatures_vehicles.md",
+      "category": "modelling",
+      "title": "Universal Creatures & Vehicles (Blueprints)",
+      "bytes": 3053,
+      "sha256": "e4097718b434b138af938a387dba2efa076302d2ca9bb6f946be67685a498fb4",
+      "keywords": [
+        "creatures",
+        "modelling",
+        "universal",
+        "vehicles"
+      ],
+      "summary": "Scale every creature or vehicle by height `H` or length `L`. Break boxy blobs with `WedgePart`, `CornerWedgePart`, `Enum.PartType.Cylinder`, and `Enum.PartType."
+    },
+    {
+      "path": "modelling/07_universal_mesh_welds_pbr.md",
+      "category": "modelling",
+      "title": "Universal Mesh, Welds, PBR & Grounding",
+      "bytes": 3171,
+      "sha256": "61967605e2982714dfae231bc18e2259f46a1a5bfd58612898629ca688f162bf",
+      "keywords": [
+        "mesh",
+        "modelling",
+        "pbr",
+        "universal",
+        "welds"
+      ],
+      "summary": "Turn sculpted assemblies into production-ready models with clean collisions, reliable welding, PBR, and exact grounding for any tilt."
+    },
+    {
+      "path": "modelling/08_universal_weapon_prop_detailing.md",
+      "category": "modelling",
+      "title": "Weapon & Prop Detailing (Anti-Floating / Tapered Geometry)",
+      "bytes": 3085,
+      "sha256": "926764a27238b30c53b20ada8cc368a57403ab7503fe848cac170d76a5bf25e2",
+      "keywords": [
+        "detailing",
+        "modelling",
+        "prop",
+        "universal",
+        "weapon"
+      ],
+      "summary": "Eliminate blocky slabs, toothpick blades, and disconnected floating handles on **every** weapon, tool, relic, or hard-surface prop."
+    },
+    {
+      "path": "building/01_modular_grid_architecture.md",
+      "category": "building",
+      "title": "Modular Grid Architecture (Roblox Building)",
+      "bytes": 2952,
+      "sha256": "4610207e922e15284940e8971db601091f7df3538aba8859b033df8baf28f790",
+      "keywords": [
+        "architecture",
+        "building",
+        "grid",
+        "modular"
+      ],
+      "summary": "Build every structure on an integer snap grid so walls, pillars, roofs, and props align seamlessly with zero gaps or Z-fighting."
+    },
+    {
+      "path": "building/02_materials_color_palettes.md",
+      "category": "building",
+      "title": "Materials & Color Palettes (60-30-10 Rule)",
+      "bytes": 2811,
+      "sha256": "137740b76814179e7465f171b591594dc007be18d8f9196c2e94ab1302e1ec17",
+      "keywords": [
+        "building",
+        "color",
+        "materials",
+        "palettes"
+      ],
+      "summary": "Only use real Roblox `Enum.Material` values! Never invent material names (`Gold`, `Obsidian`, `Paper`, `Steel`, `Stone` do **not** exist in Roblox)."
+    },
+    {
+      "path": "building/03_scale_interior_framing.md",
+      "category": "building",
+      "title": "Scale & Interior Framing",
+      "bytes": 2803,
+      "sha256": "e135739bc3efc58bd77dafebc859efca46d5ee656b88c29f0ba64b3c1459ffe4",
+      "keywords": [
+        "building",
+        "framing",
+        "interior",
+        "scale"
+      ],
+      "summary": "Good interiors guide the player's eye from spawn to the goal within **1 second** without floating UI arrows."
+    },
+    {
+      "path": "building/04_universal_level_layout_flow.md",
+      "category": "building",
+      "title": "Universal Level Layout & Player Flow",
+      "bytes": 3142,
+      "sha256": "8e1bba993fd693ee3553df711c37f5bbec0ba69ee20b3ef1501ce2c755ee2b1d",
+      "keywords": [
+        "building",
+        "flow",
+        "layout",
+        "level",
+        "universal"
+      ],
+      "summary": "Build readable, fun, mobile-safe levels for ANY genre (arena, obby, dungeon, town, lobby, sci-fi base, forest) before prop dressing."
+    },
+    {
+      "path": "building/05_universal_architectural_detailing.md",
+      "category": "building",
+      "title": "Architectural Detailing (Anti-Blockout Rules)",
+      "bytes": 3071,
+      "sha256": "3fe19f397b65cb61b03ee3a6ffbc49f8fce46cae9631195ab31d4fb9d69af22d",
+      "keywords": [
+        "architectural",
+        "building",
+        "detailing",
+        "universal"
+      ],
+      "summary": "Never emit bare flat boxes! Apply **depth, overhang, rhythm, and grounding** on every building, shrine, tower, or sci-fi structure using native `Part` / `WedgeP"
+    },
+    {
+      "path": "map_lighting/01_lighting_golden_day.md",
+      "category": "map_lighting",
+      "title": "Lighting Preset: Golden Stylized Day",
+      "bytes": 2970,
+      "sha256": "ad20065f1fca8aef28d42c67f4c64ba1abb9e08ca3a347e09ddb59d855470335",
+      "keywords": [
+        "day",
+        "golden",
+        "lighting",
+        "map_lighting"
+      ],
+      "summary": "Warm late-afternoon sun (`ClockTime = 15.8`) produces long sculpting shadows, rich gold highlights, and cool blue shadow fill so models look dimensional instead"
+    },
+    {
+      "path": "map_lighting/02_lighting_night_cyber.md",
+      "category": "map_lighting",
+      "title": "Lighting Preset: Night Cyber",
+      "bytes": 2605,
+      "sha256": "688e8db2614e64d7593ff6f78dcb9cb2ea1f7a7a3c07799dda5bc32036cfc8fd",
+      "keywords": [
+        "cyber",
+        "lighting",
+        "map_lighting",
+        "night"
+      ],
+      "summary": "Deep indigo shadow base with sharp cyan/magenta rim separation. Restraint on `BloomEffect` keeps neon readable and avoids blinding purple smear."
+    },
+    {
+      "path": "map_lighting/03_lighting_dark_fantasy.md",
+      "category": "map_lighting",
+      "title": "Lighting Preset: Dark Fantasy",
+      "bytes": 2758,
+      "sha256": "b6c8abd2aa1712defff6b5417d887b926b2e7b9c133489e4ba12c92530932dd7",
+      "keywords": [
+        "dark",
+        "fantasy",
+        "lighting",
+        "map_lighting"
+      ],
+      "summary": "Moody desaturated slate shadows carved open by warm amber torchlight. Dark does **not** mean pitch-black—player silhouettes and doorways must remain legible at "
+    },
+    {
+      "path": "map_lighting/04_biome_composition_budgets.md",
+      "category": "map_lighting",
+      "title": "Biome Composition & Performance Budgets",
+      "bytes": 2935,
+      "sha256": "0207e6b8323cfc8d5772c7933d7cf38b8ac69e3a4c7442073522c8354684804d",
+      "keywords": [
+        "biome",
+        "budgets",
+        "composition",
+        "map_lighting"
+      ],
+      "summary": "Structure every playable zone in clear depth layers and respect tight part, light, and physics budgets so maps run smoothly on desktop and mobile alike."
+    },
+    {
+      "path": "scripting/01_luau_architecture_services.md",
+      "category": "scripting",
+      "title": "Luau Architecture & Service Separation",
+      "bytes": 2791,
+      "sha256": "f810088c11e51f64b0546aa736566d5af42afffa647b0c107654d17de5a29956",
+      "keywords": [
+        "architecture",
+        "luau",
+        "scripting",
+        "services"
+      ],
+      "summary": "Organize Roblox projects with clear authority boundaries so server state stays secure, client visuals stay snappy, and shared constants never drift."
+    },
+    {
+      "path": "scripting/02_roblox_api_guardrails_2026.md",
+      "category": "scripting",
+      "title": "Roblox API Guardrails (2026 Verified)",
+      "bytes": 2864,
+      "sha256": "9d84b50d6ced22789e13184ef0564319850132cfbd22e1df76ac17754fb3d38f",
+      "keywords": [
+        "api",
+        "guardrails",
+        "roblox",
+        "scripting"
+      ],
+      "summary": "Use this lookup table to eliminate the most common AI-generated Roblox API hallucinations. Every entry in the right column is verified Studio Luau."
+    },
+    {
+      "path": "scripting/03_cleanup_janitor_performance.md",
+      "category": "scripting",
+      "title": "Cleanup, Janitor/Trove & Performance",
+      "bytes": 2782,
+      "sha256": "1fe9e1cd2e2a7f137fcdd17f435eb5eaeb04ec0e35153f8589d3ee9152140520",
+      "keywords": [
+        "cleanup",
+        "janitor",
+        "performance",
+        "scripting"
+      ],
+      "summary": "Memory leaks from undisconnected `RBXScriptConnection`s and orphaned VFX parts are the #1 cause of late-session lag in Roblox games."
+    },
+    {
+      "path": "scripting/04_studio_self_check_loop.md",
+      "category": "scripting",
+      "title": "Studio Post-Generation Self-Check Loop",
+      "bytes": 2799,
+      "sha256": "c29cd5c45753f12691a66ac5be70b5020efb740ca6071bac74ec2df83283a512",
+      "keywords": [
+        "check",
+        "loop",
+        "scripting",
+        "self",
+        "studio"
+      ],
+      "summary": "Run this fast, repeatable 4-gate check immediately after generating any Roblox build or script—before handing it to the user or finishing a turn."
+    },
+    {
+      "path": "ui/01_ui_design_system_tokens.md",
+      "category": "ui",
+      "title": "UI Design System & Tokens",
+      "bytes": 3147,
+      "sha256": "2ec591a9da50bd15eeb612b9dabf39fa9edc4338da559cc366eead444c610449",
+      "keywords": [
+        "design",
+        "system",
+        "tokens",
+        "ui"
+      ],
+      "summary": "Build resolution-independent Roblox UI from shared tokens, constraints, and safe-area rules instead of hardcoded pixel boxes."
+    },
+    {
+      "path": "ui/02_ui_hud_inventory_layout.md",
+      "category": "ui",
+      "title": "UI HUD, Inventory & Modal Layouts",
+      "bytes": 2855,
+      "sha256": "499c2f6e0741cc050ddba7fdd753e5836a68debd16ce263f7eb01ac7a57706e1",
+      "keywords": [
+        "hud",
+        "inventory",
+        "layout",
+        "ui"
+      ],
+      "summary": "Reusable container hierarchies for status bars, hotbars, slot grids, and modals with mobile touch and gamepad focus hygiene."
+    },
+    {
+      "path": "ui/03_ui_motion_feedback.md",
+      "category": "ui",
+      "title": "UI Motion, Feedback & Cleanup",
+      "bytes": 3120,
+      "sha256": "d112877113437b6fe3029e1a3effd3c8e33cea327a87111e3a631643ad1bc8b2",
+      "keywords": [
+        "feedback",
+        "motion",
+        "ui"
+      ],
+      "summary": "Fast, predictable micro-interactions make Roblox interfaces feel responsive without blocking input or leaking tweens."
+    },
+    {
+      "path": "ai_gameplay/01_npc_fsm_pathfinding.md",
+      "category": "ai_gameplay",
+      "title": "Server-Side NPC FSM & Pathfinding",
+      "bytes": 3180,
+      "sha256": "c6c90e6deb9a5176cd5f56bb7e817e56c1df6818716426469b221dd54f0a85b5",
+      "keywords": [
+        "ai_gameplay",
+        "fsm",
+        "npc",
+        "pathfinding"
+      ],
+      "summary": "Run all NPC decisions on the server with a clear finite-state machine, throttled pathfinding, and distance-scaled ticks."
+    },
+    {
+      "path": "ai_gameplay/02_combat_hitbox_state.md",
+      "category": "ai_gameplay",
+      "title": "Server-Authoritative Combat, Hitboxes & State",
+      "bytes": 3109,
+      "sha256": "e5adb5d9b621e5f9a3a5be70a64fcde1429de06cbeb5e540cf2a853cddba59fd",
+      "keywords": [
+        "ai_gameplay",
+        "combat",
+        "hitbox",
+        "state"
+      ],
+      "summary": "Keep damage, stamina, i-frames, and hit validation strictly on the server while dispatching crisp hitstop and VFX events to clients."
+    },
+    {
+      "path": "ai_gameplay/03_datastore_economy_security.md",
+      "category": "ai_gameplay",
+      "title": "DataStore, Economy & Remote Security",
+      "bytes": 3105,
+      "sha256": "2447dbc7dd021fa7237f3333891defadcbea5735c05e391fd4f85cff231c0a8b",
+      "keywords": [
+        "ai_gameplay",
+        "datastore",
+        "economy",
+        "security"
+      ],
+      "summary": "Prevent dupes, data loss, and exploiters with session-locked persistence, server-only catalogs, and strict remote validation."
+    }
+  ]
+}
