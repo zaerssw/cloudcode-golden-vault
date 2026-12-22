@@ -527,14 +527,22 @@ function HelperKit.groundModel(model: any, floorY: any?): number
         return 0
     end
     local targetY = toNumber(floorY, 0)
-    local ok, bbCF, bbSize = pcall(function()
-        return model:GetBoundingBox()
-    end)
-    if not ok or typeof(bbCF) ~= "CFrame" then
+    local minY = math.huge
+    for _, inst in ipairs(model:GetDescendants()) do
+        if inst:IsA("BasePart") then
+            local cf = inst.CFrame
+            local s = inst.Size
+            local extY = (math.abs(cf.RightVector.Y) * s.X + math.abs(cf.UpVector.Y) * s.Y + math.abs(cf.LookVector.Y) * s.Z) * 0.5
+            local partMinY = cf.Position.Y - extY
+            if partMinY < minY then
+                minY = partMinY
+            end
+        end
+    end
+    if minY == math.huge then
         return 0
     end
-    local bottomY = bbCF.Position.Y - bbSize.Y * 0.5
-    local deltaY = targetY - bottomY
+    local deltaY = targetY - minY
     model:PivotTo(model:GetPivot() + Vector3.new(0, deltaY, 0))
     return deltaY
 end

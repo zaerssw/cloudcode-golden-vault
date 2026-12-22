@@ -98,3 +98,7 @@ These are original, compact implementation notes. The links identify the specifi
 - [Roblox Development Academy](https://github.com/Raizel10123/AI/tree/32f18ddde8dcaebcd93715665eef7e22e72fb0cb/Roblox-Development-Academy/docs) — R6 character pipeline and UV guidance for modelling 12.
 - [Vanta UI notes](https://github.com/Raizel10123/AI/tree/32f18ddde8dcaebcd93715665eef7e22e72fb0cb/Vanta%20Obsidian%20Vault/01%20UI) — UI 04 and 06–13 draw on reference measurement, genre treatments, store state tests, match HUDs, gamepad navigation, dynamic localization, CanvasGroup, rendered icons and tower inspectors.
 - [Vanta development notes](https://github.com/Raizel10123/AI/tree/32f18ddde8dcaebcd93715665eef7e22e72fb0cb/Vanta%20Obsidian%20Vault) — animation 11 uses the event marker topic (03), building 06 covers procedural generation and seed validation (06), scripting 05 covers module startup (07), SFX 07 covers adaptive music (09), UI 12 and gameplay 04 cover reward feedback and onboarding (10).
+
+## Animation verification · 2.1.2
+
+- Local `janim-v2-beta.skill` (distilled notes only, no video/Python/MediaPipe pipeline bundled) — informs `animation/12_anim_loop_and_verify.md` (FK rebuild invariant `child = parent * C0 * Transform * C1:Inverse()`, cubic Hermite velocity-matched loop closing, dual `Motor6D`/`AnimationConstraint` angle verification snippet) and optional read-only helper `tools/roblox_helpers/dump_rig.luau`.

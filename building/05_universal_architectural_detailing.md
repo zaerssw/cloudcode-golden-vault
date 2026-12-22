@@ -28,6 +28,6 @@ local function addOverhangRoof(parent: Instance, center: Vector3, spanX: number,
         })
     end
 end
--- Always finish with: HK.groundModel(model, floorY) (uses GetBoundingBox + PivotTo; NEVER deprecated SetPrimaryPartCFrame!)
+-- Always finish with: HK.groundModel(model, floorY) (world-space minY + PivotTo; safe if PrimaryPart==nil or rotated cylinders; NEVER SetPrimaryPartCFrame!)
 ```
 *2-pass rule: (1) Build stepped foundation + pilasters + recessed walls + doors/windows + overhanging roof -> (2) Capture viewport with Gemini Vision -> fix any floating/bare wall.*

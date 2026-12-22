@@ -1,18 +1,22 @@
 {
   "name": "CloudCode Golden Vault",
-  "version": "2.1.0",
-  "card_count": 78,
-  "total_bytes": 202930,
-  "total_kb": 198.17,
+  "version": "2.1.2",
+  "card_count": 80,
+  "total_bytes": 210081,
+  "total_kb": 205.16,
   "max_card_bytes": 3196,
   "categories": {
+    "ui": {
+      "count": 14,
+      "bytes": 29566
+    },
     "vfx": {
       "count": 16,
       "bytes": 46424
     },
     "animation": {
-      "count": 11,
-      "bytes": 30896
+      "count": 12,
+      "bytes": 33731
     },
     "sfx": {
       "count": 7,
@@ -20,11 +24,11 @@
     },
     "modelling": {
       "count": 12,
-      "bytes": 29928
+      "bytes": 29939
     },
     "building": {
       "count": 6,
-      "bytes": 16186
+      "bytes": 16219
     },
     "map_lighting": {
       "count": 4,
@@ -33,10 +37,6 @@
     "scripting": {
       "count": 5,
       "bytes": 12659
-    },
-    "ui": {
-      "count": 13,
-      "bytes": 25294
     },
     "ai_gameplay": {
       "count": 4,
@@ -105,8 +105,8 @@
       "path": "ui/05_stud_ui_studui_simulator_slab.md",
       "category": "ui",
       "title": "Stud UI for chunky simulator windows",
-      "bytes": 1753,
-      "sha256": "9d147b350134b684d5231e4b5f8625c6f8aa7a2973445a16d915a965290ea4fd",
+      "bytes": 3021,
+      "sha256": "1b29eb368099e2e5d541d0d5ae1308268217516f14582e3e65c174d20ca405cb",
       "keywords": [
         "simulator",
         "slab",
@@ -232,6 +232,22 @@
         "upgrade"
       ],
       "summary": "Use when players select a placed tower, compare upgrades and change targets without losing sight of the lane."
+    },
+    {
+      "path": "ui/14_studui_gotchas_and_refkit.md",
+      "category": "ui",
+      "title": "StudUI Gotchas, RefKit & Standalone Fallback",
+      "bytes": 3004,
+      "sha256": "1e468a138356a8bc26abb8b4079dbb59830debe15adb0a09fa8d655041062167",
+      "keywords": [
+        "ui",
+        "studui",
+        "refkit",
+        "gotchas",
+        "studs",
+        "simulator"
+      ],
+      "summary": "Engine traps (UIGradient multiply, Sibling ZIndex, rotated ClipsDescendants, ClearAllChildren UIGridLayout), RefKit/StudSlabUI modules, and standalone whole-stud fallback using rbxassetid://99680301410340."
     },
     {
       "path": "vfx/01_vfx_principles.md",
@@ -610,6 +626,24 @@
       "summary": "Use when a swing, footstep, reload or spell cue drifts as playback speed changes. Bind cosmetic cues to authored markers on the actual track."
     },
     {
+      "path": "animation/12_anim_loop_and_verify.md",
+      "category": "animation",
+      "title": "Seamless Loop Closing & Rig Verification",
+      "bytes": 2835,
+      "sha256": "1ac597ecfb69445d835e1763923c758f5cdb191ca923ff23ca6859014605ed65",
+      "keywords": [
+        "loop",
+        "verify",
+        "hermite",
+        "animationconstraint",
+        "motor6d",
+        "keyframesequence",
+        "animation",
+        "r15"
+      ],
+      "summary": "Cubic Hermite velocity-matched loop wrapping, FK rebuild invariant, timestamp normalization, and dual Motor6D/AnimationConstraint Studio degree-error verification."
+    },
+    {
       "path": "sfx/01_sfx_principles_layering.md",
       "category": "sfx",
       "title": "SFX Principles, Layering & Mixing (`Sound` / `SoundGroup`)",
@@ -810,8 +844,8 @@
       "path": "modelling/08_universal_weapon_prop_detailing.md",
       "category": "modelling",
       "title": "Weapon & Prop Detailing (Anti-Floating / Tapered Geometry)",
-      "bytes": 3085,
-      "sha256": "926764a27238b30c53b20ada8cc368a57403ab7503fe848cac170d76a5bf25e2",
+      "bytes": 3096,
+      "sha256": "d529d4e207622f703f31c0f9b9145a88f1f9eeaa8b7f29d88ed9840bdd0926a8",
       "keywords": [
         "detailing",
         "modelling",
@@ -945,8 +979,8 @@
       "path": "building/05_universal_architectural_detailing.md",
       "category": "building",
       "title": "Architectural Detailing (Anti-Blockout Rules)",
-      "bytes": 3071,
-      "sha256": "3fe19f397b65cb61b03ee3a6ffbc49f8fce46cae9631195ab31d4fb9d69af22d",
+      "bytes": 3104,
+      "sha256": "e30035ceb8f254276c0b0ce93c97fb4da656fd92605a987cab57e365521070e2",
       "keywords": [
         "architectural",
         "building",
