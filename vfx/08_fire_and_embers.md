@@ -6,10 +6,10 @@ Torches, campfires, burning props, dragon breath tails. **3-layer stack**: white
 ## Parameters
 | Layer | Texture | Size | Transp. | ColorSequence | Life | Speed | Rate | Z | Orient |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Core | `fire_main.dds` | `1.1->0` | `.05->1` | `255,255,220->255,200,65` | `.28..42` | `2.5..4.5` | `16` | `1` | `Camera` |
-| Mid | `fire_main.dds` | `1.8->2.4->.3` | `.2->1` | `255,150,35->195,40,15` | `.45..75` | `3..5.5` | `20` | `0` | `Camera` |
-| Smoke | `smoke_main.dds` | `1.5->4.6` | `.75->.45->1` | `48,42,40->25,25,28` | `1.2..2` | `2.5..4.5` | `8` | `-.5` | `Camera` |
-| Embers | `fire_sparks_main.dds` | `.22->0` | `0->1` | `255,240,160->255,95,20` | `.8..1.6` | `4..8` | `10` | `2` | `Camera` |
+| Core | `fire_main.dds` | `1.1->0` | `.05->1` | `255,255,220->255,200,65` | `.28..42` | `2.5..4.5` | `16` | `1` | `FacingCamera` |
+| Mid | `fire_main.dds` | `1.8->2.4->.3` | `.2->1` | `255,150,35->195,40,15` | `.45..75` | `3..5.5` | `20` | `0` | `FacingCamera` |
+| Smoke | `smoke_main.dds` | `1.5->4.6` | `.75->.45->1` | `48,42,40->25,25,28` | `1.2..2` | `2.5..4.5` | `8` | `-.5` | `FacingCamera` |
+| Embers | `fire_sparks_main.dds` | `.22->0` | `0->1` | `255,240,160->255,95,20` | `.8..1.6` | `4..8` | `10` | `2` | `FacingCamera` |
 
 ## Luau Recipe
 ```lua

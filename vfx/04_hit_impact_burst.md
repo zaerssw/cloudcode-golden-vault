@@ -6,9 +6,9 @@ Melee hits, projectiles, parries, slam contacts. Keep duration snappy (`0.18–0
 ## Parameters
 | Layer | Texture | Size | Transp. | ColorSequence | Life | Speed | Burst | Z | Orient |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Flash | `explosion01_core_main.dds` | `1.2->6.5` | `0->1` | `255,255,255->255,200,100` | `.10..14` | `.01` | `1` | `3` | `Camera` |
+| Flash | `explosion01_core_main.dds` | `1.2->6.5` | `0->1` | `255,255,255->255,200,100` | `.10..14` | `.01` | `1` | `3` | `FacingCamera` |
 | Sparks | `fire_sparks_main.dds` | `.45->0` | `0->1` | `255,250,210->255,130,35` | `.18..34` | `22..44` | `16` | `2` | `VelPar` |
-| Dust | `smoke_main.dds` | `1.4->4.6` | `.35->1` | `195,185,170->110,105,100` | `.28..46` | `6..14` | `8` | `0` | `Camera` |
+| Dust | `smoke_main.dds` | `1.4->4.6` | `.35->1` | `195,185,170->110,105,100` | `.28..46` | `6..14` | `8` | `0` | `FacingCamera` |
 | Ring | `explosion01_shockwave_main.dds` | `1->9` | `.15->1` | `255,245,215->255,170,80` | `.18..22` | `.01` | `1` | `1` | `VelPerp` |
 
 ## Luau Recipe

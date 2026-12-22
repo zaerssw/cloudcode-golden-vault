@@ -1,6 +1,6 @@
-# CloudCode Golden Vault 2.3.0
+# CloudCode Golden Vault 2.3.3
 
-90 focused Roblox & Blender/CloudCode3D development cards across 10 categories. Each fits within 3,200 UTF-8 bytes. Index files and helper code are separate. The size cap controls retrieval cost. A provider can still limit or reject a request.
+96 focused Roblox & Blender/CloudCode3D development cards across 10 categories. Each fits within 3,200 UTF-8 bytes. Index files and helper code are separate. The size cap controls retrieval cost. A provider can still limit or reject a request.
 
 ## Retrieve a small context
 
@@ -11,12 +11,12 @@
 | Category | Cards | Topics |
 |---|---:|---|
 | vfx | 16 | Layered effects, flipbooks and Niagara transfer |
-| animation | 13 | R15, procedural rigs, marker sync, loop closing, weapon grip and joint verification |
+| animation | 14 | R15, procedural rigs, marker sync, loop closing, weapon grip, joint verify and headless Blender creature clips |
 | sfx | 7 | Spatial audio, mixing and adaptive music |
-| modelling | 13 | Props, creatures, reference matching, cylinder axes, wheels, foliage and R6 fit |
+| modelling | 17 | Props, faceted creatures, fur/armour plates, vehicle chassis, pre-show QA, cylinder axes, wheels, foliage and R6 fit |
 | building | 7 | Architecture, soffit/eave curves, z-fight prevention, wayfinding and generated map validation |
 | map_lighting | 4 | Lighting presets, biomes and performance |
-| scripting | 6 | Luau, engine limits, 2025–2026 API renames, module startup, cleanup and diagnostics |
+| scripting | 7 | Luau, engine limits, 2025–2026 API renames, security, ProcessReceipt, DataStores and matchmaking |
 | ui | 15 | Visual direction, HUDs, shops, icons/upload rules, navigation, localization and optional Stud UI |
 | ai_gameplay | 4 | NPCs, combat, economy and onboarding |
 | blender | 5 | Blender 5 headless gotchas, FBX/GLB pivots, A15–A18 gates, gradient atlases and CloudCode3D parametric specs |
@@ -45,6 +45,12 @@
 | Gradient palette atlas | gradient atlas | blender 04 |
 | CloudCode3D parametric | parametric glb | blender 05 |
 | Crossfade a soundtrack | adaptive music | sfx 07 |
+| Faceted creature anatomy & wings | creature anatomy | modelling 14 |
+| Fur tiers & plate armour | fur armour plates | modelling 15 |
+| Multi-angle creature QA | creature preshow qa | modelling 16 |
+| Headless Blender creature rig | blender creature rig | animation 14 |
+| Remote security, receipts & DataStores | security receipts datastore | scripting 07 |
+| Roblox vehicle chassis & wheels | vehicle chassis car | modelling 17 |
 
 Search for `studui` as one word in Smart Retrieval. The shorter term `stud` also matches Studio filenames. Stud UI is opt-in. The linked library is optional. No external assets or scripts are automatically installed. The general UI entry point is [UI art direction](ui/04_ui_visual_design_style_reference.md).
 

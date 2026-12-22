@@ -9,8 +9,8 @@ Gravity wells, void bosses, portal collapses. ZERO solid neon cylinders: matte b
 | Core | — | `8,8,8` | `0` | `4,4,8` | — | — | — | — | `Ball` |
 | Rim HL | — | — | `F=1 O=.08` | `255,220,145` | — | — | — | — | `Highlight` |
 | Swirl | `forcefield_vortex_main.dds` | `18->24` | `1->.2->1` | `255,200,100->110,35,130` | `2..2.8` | `.01` | `6` | `.5` | `VelPerp` |
-| Halo | `forcefield_glow_main.dds` | `14->16` | `.45->1` | `255,230,170->255,140,40` | `1.2..1.5` | `.01` | `3` | `-1` | `Camera` |
-| Smoke | `smoke_main.dds` | `4->10` | `.6->1` | `40,20,30->15,8,18` | `1.4..2` | `1.5..3` | `12` | `.2` | `Camera` |
+| Halo | `forcefield_glow_main.dds` | `14->16` | `.45->1` | `255,230,170->255,140,40` | `1.2..1.5` | `.01` | `3` | `-1` | `FacingCamera` |
+| Smoke | `smoke_main.dds` | `4->10` | `.6->1` | `40,20,30->15,8,18` | `1.4..2` | `1.5..3` | `12` | `.2` | `FacingCamera` |
 | Ring | `explosion01_shockwave_main.dds` | `6->34` | `.3->1` | `255,190,100->140,60,180` | `1..1.4` | `.01` | `1.5` | `-.5` | `VelPerp` |
 
 ## Luau Recipe

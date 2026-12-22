@@ -1,6 +1,6 @@
 {
   "name": "CloudCode Golden Vault",
-  "version": "2.3.0",
+  "version": "2.3.3",
   "card_count": 90,
   "total_bytes": 238274,
   "total_kb": 232.69,
@@ -282,14 +282,14 @@
         "principles",
         "vfx"
       ],
-      "summary": "Foundation for every Roblox VFX asset. Layer translucent emitters, beams, trails, and brief highlights—never solid opaque neon shapes. Replicate VFX via `FireAl"
+      "summary": "Foundation for every Roblox VFX asset. Layer translucent emitters, beams, trails, and brief highlights\u2014never solid opaque neon shapes. Replicate VFX via `FireAl"
     },
     {
       "path": "vfx/02_black_hole_singularity.md",
       "category": "vfx",
       "title": "Black Hole Singularity",
-      "bytes": 3098,
-      "sha256": "30ef8a9a9296d617bad4340a26122983cfb673030019fe379fef16a604e427ef",
+      "bytes": 3110,
+      "sha256": "86e69c9d1e1d9f8922aa421efb93198bdf8745262753e685e2debc6ed9818220",
       "keywords": [
         "black",
         "hole",
@@ -316,35 +316,35 @@
       "path": "vfx/04_hit_impact_burst.md",
       "category": "vfx",
       "title": "Hit Impact Burst",
-      "bytes": 2855,
-      "sha256": "db5930b46c32e7784cb710c25979fb93794337bc1a8561da47be1930e46ed3b2",
+      "bytes": 2867,
+      "sha256": "9d99bbc34842bd91d5832aad85fbbeb221c08a901be92f451666f041f9e7bc80",
       "keywords": [
         "burst",
         "hit",
         "impact",
         "vfx"
       ],
-      "summary": "Melee hits, projectiles, parries, slam contacts. Keep duration snappy (`0.18–0.38s`) so combat reads cleanly."
+      "summary": "Melee hits, projectiles, parries, slam contacts. Keep duration snappy (`0.18\u20130.38s`) so combat reads cleanly."
     },
     {
       "path": "vfx/05_explosion_shockwave.md",
       "category": "vfx",
       "title": "Explosion & Shockwave (3-Stage)",
-      "bytes": 3145,
-      "sha256": "71e727e161d01f3fbb2f6b7e12987b94ba7b4e1563fa7bed37a66d400284a01d",
+      "bytes": 2935,
+      "sha256": "771a3c93ac454f0e15d7df7a8416f542cf95aa569e30556a16ea2419d792724d",
       "keywords": [
         "explosion",
         "shockwave",
         "vfx"
       ],
-      "summary": "Bombs, slams, meteors: **Anticipation** (0–.08s pinch) -> **Peak** (.08–.32s flash/ring/`trauma=.75`) -> **Dissipation** (.32–2.2s smoke/sparks)."
+      "summary": "Bombs, slams, meteors: **Anticipation** (0\u2013.08s pinch) -> **Peak** (.08\u2013.32s flash/ring/`trauma=.75`) -> **Dissipation** (.32\u20132.2s smoke/sparks)."
     },
     {
       "path": "vfx/06_aura_powerup.md",
       "category": "vfx",
       "title": "Aura & Power-Up",
-      "bytes": 3180,
-      "sha256": "dbd74c20e72cea63d47893b7873023631a9dd302645fd4f68174025a43ee2b54",
+      "bytes": 3192,
+      "sha256": "a5f50b0ce456538d34b91ab91131565719cf2401cf86b54490a4754afb73c448",
       "keywords": [
         "aura",
         "powerup",
@@ -369,8 +369,8 @@
       "path": "vfx/08_fire_and_embers.md",
       "category": "vfx",
       "title": "Fire & Embers (3-Layer Flame)",
-      "bytes": 2788,
-      "sha256": "efd58c17198c88397f62d70aa4ca955a6b4879fc2a458bfc63823718b47d7c41",
+      "bytes": 2812,
+      "sha256": "fddc9ab9418734cccae5f76640f61b022a53b015870aaf680cdfcb119462b24a",
       "keywords": [
         "and",
         "embers",
@@ -411,8 +411,8 @@
       "path": "vfx/11_energy_beam_laser.md",
       "category": "vfx",
       "title": "Energy Beam / Laser",
-      "bytes": 3084,
-      "sha256": "32b322ee921de64a9c5cb84bc6d8c9fff59a2c0835ba710e0f0cc1d4797ecc19",
+      "bytes": 3042,
+      "sha256": "67592eb8a8df223967838f3e5cc13696844eb0b92990815a2bb74d26a1835ead",
       "keywords": [
         "beam",
         "energy",
@@ -446,7 +446,7 @@
         "universal",
         "vfx"
       ],
-      "summary": "Design any Roblox VFX from scratch—spells, hits, dashes, or ultimates. **Never use solid opaque neon cylinders or spheres** as blasts; layer translucent emitter"
+      "summary": "Design any Roblox VFX from scratch\u2014spells, hits, dashes, or ultimates. **Never use solid opaque neon cylinders or spheres** as blasts; layer translucent emitter"
     },
     {
       "path": "vfx/14_universal_textures_color_math.md",
@@ -545,7 +545,7 @@
         "cycle",
         "sprint"
       ],
-      "summary": "Aggressive forward drive, crisp flight phase (both feet airborne briefly), high knee lift, compact 90° elbow pump. All angles in **DEGREES** (`[rx, ry, rz]`), p"
+      "summary": "Aggressive forward drive, crisp flight phase (both feet airborne briefly), high knee lift, compact 90\u00b0 elbow pump. All angles in **DEGREES** (`[rx, ry, rz]`), p"
     },
     {
       "path": "animation/05_jump_fall_land.md",
@@ -601,7 +601,7 @@
         "motion",
         "universal"
       ],
-      "summary": "Author readable, weighty animation for any rig or game genre—melee, shooters, sports, emotes, or creatures—before touching joint numbers."
+      "summary": "Author readable, weighty animation for any rig or game genre\u2014melee, shooters, sports, emotes, or creatures\u2014before touching joint numbers."
     },
     {
       "path": "animation/09_universal_rig_quadruped_boss.md",
@@ -616,7 +616,7 @@
         "rig",
         "universal"
       ],
-      "summary": "Animate any custom skeleton—wolves, horses, winged dragons, spiders, towering bosses, tails, chains, or FPS viewmodels—by layering phase-shifted FK waves over s"
+      "summary": "Animate any custom skeleton\u2014wolves, horses, winged dragons, spiders, towering bosses, tails, chains, or FPS viewmodels\u2014by layering phase-shifted FK waves over s"
     },
     {
       "path": "animation/10_universal_procedural_ik_spring.md",
@@ -631,7 +631,7 @@
         "spring",
         "universal"
       ],
-      "summary": "Add alive, responsive secondary motion—breathing, landing squash, weapon sway, camera recoil, banking lean, head tracking, and ground planting—on top of any key"
+      "summary": "Add alive, responsive secondary motion\u2014breathing, landing squash, weapon sway, camera recoil, banking lean, head tracking, and ground planting\u2014on top of any key"
     },
     {
       "path": "animation/11_animation_marker_vfx_sound_sync.md",
@@ -724,7 +724,7 @@
         "magic",
         "sfx"
       ],
-      "summary": "Build tension cleanly across windup → peak hold → explosive release using paired looping layers and a snappy transient."
+      "summary": "Build tension cleanly across windup \u2192 peak hold \u2192 explosive release using paired looping layers and a snappy transient."
     },
     {
       "path": "sfx/04_explosions_rumble_layers.md",
@@ -823,7 +823,7 @@
         "pedestals",
         "props"
       ],
-      "summary": "Floating or sunken props break immersion immediately. Compute every stacked `Y` coordinate from `floorY`—never guess offsets."
+      "summary": "Floating or sunken props break immersion immediately. Compute every stacked `Y` coordinate from `floorY`\u2014never guess offsets."
     },
     {
       "path": "modelling/04_organic_stylized_rules.md",
@@ -1126,7 +1126,7 @@
         "lighting",
         "map_lighting"
       ],
-      "summary": "Moody desaturated slate shadows carved open by warm amber torchlight. Dark does **not** mean pitch-black—player silhouettes and doorways must remain legible at "
+      "summary": "Moody desaturated slate shadows carved open by warm amber torchlight. Dark does **not** mean pitch-black\u2014player silhouettes and doorways must remain legible at "
     },
     {
       "path": "map_lighting/04_biome_composition_budgets.md",
@@ -1197,7 +1197,7 @@
         "self",
         "studio"
       ],
-      "summary": "Run this fast, repeatable 4-gate check immediately after generating any Roblox build or script—before handing it to the user or finishing a turn."
+      "summary": "Run this fast, repeatable 4-gate check immediately after generating any Roblox build or script\u2014before handing it to the user or finishing a turn."
     },
     {
       "path": "scripting/05_module_startup_dependency_lifecycle.md",
@@ -1386,6 +1386,95 @@
         "blender"
       ],
       "summary": "Declarative JSON schema for CloudCode studio3d-parametric.js (8 vehicles, 6 weapons, 4 structures, 8 trees), 1m=3.57st scale, Portable Blender 4.5.3 LTS & GLB pipeline."
+    },
+    {
+      "path": "animation/14_blender_headless_creature_rig.md",
+      "category": "animation",
+      "title": "Blender Headless Creature Rig & Clips",
+      "bytes": 2579,
+      "sha256": "4efdf706a0ad1144deb4c3a0925c55b68137ebf9abb80774d9694a6e0f1a8c4e",
+      "keywords": [
+        "animation",
+        "14",
+        "blender",
+        "headless",
+        "creature",
+        "rig"
+      ]
+    },
+    {
+      "path": "modelling/14_faceted_creature_anatomy.md",
+      "category": "modelling",
+      "title": "Faceted Creature Anatomy (Multi-Solid)",
+      "bytes": 2504,
+      "sha256": "7e1a329c4b85ef77e14de7bdeb1437d40a0ea88a3f9f247d688acbc9b3fc0f92",
+      "keywords": [
+        "modelling",
+        "14",
+        "faceted",
+        "creature",
+        "anatomy"
+      ]
+    },
+    {
+      "path": "modelling/15_layered_fur_and_armour_plates.md",
+      "category": "modelling",
+      "title": "Layered Fur, Manes & Plate Armour",
+      "bytes": 2539,
+      "sha256": "f0043572ad6414429726c9a4032bc6a970038b9a047901ece6dda3662b832b37",
+      "keywords": [
+        "modelling",
+        "15",
+        "layered",
+        "fur",
+        "and",
+        "armour",
+        "plates"
+      ]
+    },
+    {
+      "path": "modelling/16_creature_visual_preshow_qa.md",
+      "category": "modelling",
+      "title": "Creature Visual Pre-Show QA",
+      "bytes": 2278,
+      "sha256": "360f62095f22f00cac07ac1f7d4a8498ce4461ee105b9e7b246354ebd37826c8",
+      "keywords": [
+        "modelling",
+        "16",
+        "creature",
+        "visual",
+        "preshow",
+        "qa"
+      ]
+    },
+    {
+      "path": "modelling/17_roblox_vehicle_chassis.md",
+      "category": "modelling",
+      "title": "Roblox Vehicle Chassis & Proportions",
+      "bytes": 2475,
+      "sha256": "8123cae205d001dad0c9a17012516c4a6fabe5e85983b7983a9aec55d00a3de0",
+      "keywords": [
+        "modelling",
+        "17",
+        "roblox",
+        "vehicle",
+        "chassis"
+      ]
+    },
+    {
+      "path": "scripting/07_security_receipts_and_datastores.md",
+      "category": "scripting",
+      "title": "Security, Receipts, DataStores & Matchmaking",
+      "bytes": 2190,
+      "sha256": "761f0a0d703388860f138e56807fb576b486606749fb70b420b5593409f48162",
+      "keywords": [
+        "scripting",
+        "07",
+        "security",
+        "receipts",
+        "and",
+        "datastores"
+      ]
     }
   ]
 }

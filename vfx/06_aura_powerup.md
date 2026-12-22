@@ -6,9 +6,9 @@ Buffs, boss phases, charged ultimates. No solid opaque neon cylinders: layer ris
 ## Parameters
 | Layer | Texture | Size | Transp. | ColorSequence | Life | Speed | Rate | Z | Orient |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Wisps | `forcefield_glow_main.dds` | `1.2->2.8->.4` | `1->.55->1` | `white->color` | `.7..1.2` | `3..6` | `18` | `.3` | `Camera` |
+| Wisps | `forcefield_glow_main.dds` | `1.2->2.8->.4` | `1->.55->1` | `white->color` | `.7..1.2` | `3..6` | `18` | `.3` | `FacingCamera` |
 | Base Ring | `explosion01_shockwave_main.dds` | `3.5->8.5` | `.45->1` | `color` | `.9` | `.01` | `2.5` | `-.8` | `VelPerp` |
-| Sparks | `sparkles_main.dds` | `.45->0` | `.1->1` | `white->color` | `.55` | `1..3` | `14` | `1.5` | `Camera` |
+| Sparks | `sparkles_main.dds` | `.45->0` | `.1->1` | `white->color` | `.55` | `1..3` | `14` | `1.5` | `FacingCamera` |
 | Rim HL | — | — | `F=.88 O=.15` | `color` | loop | — | — | — | `Highlight` |
 | Light | — | `Range=16` | — | `color` | loop | `B=1..2.2` | — | — | `NoShadow` |
 
