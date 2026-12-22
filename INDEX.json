@@ -1,9 +1,9 @@
 {
   "name": "CloudCode Golden Vault",
-  "version": "2.2.0",
-  "card_count": 85,
-  "total_bytes": 224299,
-  "total_kb": 219.04,
+  "version": "2.3.0",
+  "card_count": 90,
+  "total_bytes": 238274,
+  "total_kb": 232.69,
   "max_card_bytes": 3196,
   "categories": {
     "ui": {
@@ -41,6 +41,10 @@
     "ai_gameplay": {
       "count": 4,
       "bytes": 10776
+    },
+    "blender": {
+      "count": 5,
+      "bytes": 13975
     }
   },
   "helper_module": "tools/HelperKit.luau",
@@ -1286,6 +1290,102 @@
         "tutorial"
       ],
       "summary": "Use for tutorial flows, early quests or a confusing first minute. Decide what action should make a new player want to repeat the loop."
+    },
+    {
+      "path": "blender/01_blender5_headless_python_gotchas.md",
+      "category": "blender",
+      "title": "Blender 5 Headless Python (bpy/bmesh) Gotchas",
+      "bytes": 2946,
+      "sha256": "69148676a41f915d1c53f4d755177fb2a96e0c4042c14d0d4bbfd06deb26c1f8",
+      "keywords": [
+        "blender",
+        "bpy",
+        "bmesh",
+        "headless",
+        "python",
+        "principled",
+        "compositor",
+        "eevee",
+        "gotchas"
+      ],
+      "summary": "Blender 5.x headless build traps: Principled BSDF socket renames, CompositorNodeTree group, Glare Bloom inputs, FFMPEG media_type, bmesh flush, and live MCP safety."
+    },
+    {
+      "path": "blender/02_roblox_export_fbx_glb_pivots.md",
+      "category": "blender",
+      "title": "Blender -> Roblox Export, Limits & Pivot Fixes",
+      "bytes": 2799,
+      "sha256": "60d7b1c2779e3a1c905bc0fd341c25dc2783a97cd092d5b5a11c20644637062d",
+      "keywords": [
+        "blender",
+        "export",
+        "fbx",
+        "glb",
+        "gltf",
+        "pivot",
+        "pivotoffset",
+        "importer",
+        "limits",
+        "meshpart"
+      ],
+      "summary": "20k/4k tri limits, 1 unit = 1 stud, GLB vs FBX export settings, Studio 3D Importer flags, and Luau PivotOffset reset + PrimaryPart bottom-centre pivot snippet."
+    },
+    {
+      "path": "blender/03_mesh_gates_symmetry_seating_caps.md",
+      "category": "blender",
+      "title": "Procedural Mesh Gates (A15-A18): Symmetry, Seating & Caps",
+      "bytes": 2841,
+      "sha256": "755561d37177f1bca37bf7662f8593606bcde1ae74e94903048342384c04ed2b",
+      "keywords": [
+        "blender",
+        "mesh",
+        "gates",
+        "symmetry",
+        "seating",
+        "self-intersection",
+        "caps",
+        "ear-clipping",
+        "qa"
+      ],
+      "summary": "Automated A15 symmetry (<=1%), A16 centering/seating (<=2%, parent-vertex accents), A17 self-intersection order, and A18 ear-clipped concave cap verification rules."
+    },
+    {
+      "path": "blender/04_gradient_palette_atlas_workflow.md",
+      "category": "blender",
+      "title": "Gradient Palette Atlas Workflow (Stylized Low-Poly)",
+      "bytes": 2706,
+      "sha256": "f22cf69ddb4e8f40eabd26e65065ecd7e0b2a94606d69207afab3353baab62e2",
+      "keywords": [
+        "blender",
+        "gradient",
+        "palette",
+        "atlas",
+        "uv",
+        "texture",
+        "stylized",
+        "lowpoly",
+        "mip"
+      ],
+      "summary": "8px/16px strip atlas sizing, 15/70/15 hue-shifted ramps, 2px border padding against mip/bilinear bleed, sRGB PNG-only export, and S X 0 vertical line UV projection."
+    },
+    {
+      "path": "blender/05_cloudcode3d_parametric_and_glb_bridge.md",
+      "category": "blender",
+      "title": "CloudCode 3D Parametric Engine & GLB Bridge",
+      "bytes": 2683,
+      "sha256": "8e1eb93a17c45ddcc585e66b330b613e19335a461effea352f526f9d2ee6b2b9",
+      "keywords": [
+        "cloudcode3d",
+        "studio3d",
+        "parametric",
+        "vehicle",
+        "weapon",
+        "architecture",
+        "tree",
+        "glb",
+        "blender"
+      ],
+      "summary": "Declarative JSON schema for CloudCode studio3d-parametric.js (8 vehicles, 6 weapons, 4 structures, 8 trees), 1m=3.57st scale, Portable Blender 4.5.3 LTS & GLB pipeline."
     }
   ]
 }

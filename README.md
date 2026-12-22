@@ -1,6 +1,6 @@
-# CloudCode Golden Vault 2.2.0
+# CloudCode Golden Vault 2.3.0
 
-85 focused Roblox development cards across 9 categories. Each fits within 3,200 UTF-8 bytes. Index files and helper code are separate. The size cap controls retrieval cost. A provider can still limit or reject a request.
+90 focused Roblox & Blender/CloudCode3D development cards across 10 categories. Each fits within 3,200 UTF-8 bytes. Index files and helper code are separate. The size cap controls retrieval cost. A provider can still limit or reject a request.
 
 ## Retrieve a small context
 
@@ -19,6 +19,7 @@
 | scripting | 6 | Luau, engine limits, 2025–2026 API renames, module startup, cleanup and diagnostics |
 | ui | 15 | Visual direction, HUDs, shops, icons/upload rules, navigation, localization and optional Stud UI |
 | ai_gameplay | 4 | NPCs, combat, economy and onboarding |
+| blender | 5 | Blender 5 headless gotchas, FBX/GLB pivots, A15–A18 gates, gradient atlases and CloudCode3D parametric specs |
 
 ## Example lookups
 
@@ -38,6 +39,11 @@
 | Cylinder axes & trace gates | trace cylinder | modelling 13 |
 | Curved roofs & z-fighting | soffit sori | building 07 |
 | Icon upload & readability | icon rules | ui 15 |
+| Blender 5 headless traps | blender headless | blender 01 |
+| FBX/GLB export & pivots | export pivot | blender 02 |
+| Mesh gates A15–A18 | mesh gates | blender 03 |
+| Gradient palette atlas | gradient atlas | blender 04 |
+| CloudCode3D parametric | parametric glb | blender 05 |
 | Crossfade a soundtrack | adaptive music | sfx 07 |
 
 Search for `studui` as one word in Smart Retrieval. The shorter term `stud` also matches Studio filenames. Stud UI is opt-in. The linked library is optional. No external assets or scripts are automatically installed. The general UI entry point is [UI art direction](ui/04_ui_visual_design_style_reference.md).

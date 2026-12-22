@@ -109,3 +109,9 @@ These are original, compact implementation notes. The links identify the specifi
 - Local `trace-build` methodology (distilled, no external links/prompts) — informs `modelling/13_reference_trace_and_cylinder_axes.md` (Blender↔Roblox `Cylinder` X/Z axis conversion, `M/V/I/X` evidence tags, per-channel median color, smooth/flat normal check, `IoU`/`aspect`/`ΔE` verification discipline).
 - Local `building-expert` (**MIT**) — informs `building/07_architecture_soffit_curves_and_zfight.md` (`+1 cm` floor z-fight offset, flat soffit vs thick roof mass, concave gable sag & `sori` eave upsweep, hidden-side closure & perspective verification traps).
 - `ui/15_icon_upload_and_style_rules.md` — original engine-reality summary (Roblox cannot load raw GitHub/local PNGs directly without upload) plus general 32px/64px icon readability guidelines. No proprietary icon images or unverified IDs are bundled.
+
+## Blender & CloudCode3D · 2.3.0
+
+- [LihFolk Vault V2 (v2.5.0)](https://github.com/lihfolk-cy/v2-vault/releases/tag/v2.5.0) (**CC BY 4.0**, https://creativecommons.org/licenses/by/4.0/) — distilled into `blender/01_blender5_headless_python_gotchas.md` (`45 Procedural Blender Assets`), `blender/02_roblox_export_fbx_glb_pivots.md` (`14 3D Modeling`), `blender/03_mesh_gates_symmetry_seating_caps.md` (`14 3D Modeling`), and `blender/04_gradient_palette_atlas_workflow.md` (`54 Untextured Stylised Modelling`).
+- `blender/05_cloudcode3d_parametric_and_glb_bridge.md` — documents CloudCode's built-in `studio3d-parametric.js` API and optional Portable Blender 4.5.3 LTS workflow.
+- Google Drive `Blender add ons and assets for eco and stylized!` contains binary Blender add-on/asset zips (`Project File.zip`, `Stylised EcoKit.zip`, `Stylized Master Tools_v1.2.zip`); kept separate and not bundled in this text-card Vault.
