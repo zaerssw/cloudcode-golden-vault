@@ -1,42 +1,42 @@
 {
   "name": "CloudCode Golden Vault",
-  "version": "2.1.2",
-  "card_count": 80,
-  "total_bytes": 210081,
-  "total_kb": 205.16,
+  "version": "2.2.0",
+  "card_count": 85,
+  "total_bytes": 224299,
+  "total_kb": 219.04,
   "max_card_bytes": 3196,
   "categories": {
     "ui": {
-      "count": 14,
-      "bytes": 29566
+      "count": 15,
+      "bytes": 32570
     },
     "vfx": {
       "count": 16,
       "bytes": 46424
     },
     "animation": {
-      "count": 12,
-      "bytes": 33731
+      "count": 13,
+      "bytes": 36582
     },
     "sfx": {
       "count": 7,
       "bytes": 19499
     },
     "modelling": {
-      "count": 12,
-      "bytes": 29939
+      "count": 13,
+      "bytes": 32900
     },
     "building": {
-      "count": 6,
-      "bytes": 16219
+      "count": 7,
+      "bytes": 19065
     },
     "map_lighting": {
       "count": 4,
       "bytes": 11268
     },
     "scripting": {
-      "count": 5,
-      "bytes": 12659
+      "count": 6,
+      "bytes": 15215
     },
     "ai_gameplay": {
       "count": 4,
@@ -248,6 +248,25 @@
         "simulator"
       ],
       "summary": "Engine traps (UIGradient multiply, Sibling ZIndex, rotated ClipsDescendants, ClearAllChildren UIGridLayout), RefKit/StudSlabUI modules, and standalone whole-stud fallback using rbxassetid://99680301410340."
+    },
+    {
+      "path": "ui/15_icon_upload_and_style_rules.md",
+      "category": "ui",
+      "title": "Game UI Icon Rules & Roblox Upload Reality",
+      "bytes": 3004,
+      "sha256": "1bf98a1e147870c68cb8f43c58fb0d27513ea2816447edd5f6db817aceefb766",
+      "keywords": [
+        "icon",
+        "icons",
+        "upload",
+        "png",
+        "svg",
+        "rbxassetid",
+        "studui",
+        "outline",
+        "ui"
+      ],
+      "summary": "Why raw PNGs in GitHub/Vault cannot load directly in Roblox ImageLabel without uploading, procedural Frame fallback rule, and 32px/64px icon readability & licensing hygiene."
     },
     {
       "path": "vfx/01_vfx_principles.md",
@@ -644,6 +663,25 @@
       "summary": "Cubic Hermite velocity-matched loop wrapping, FK rebuild invariant, timestamp normalization, and dual Motor6D/AnimationConstraint Studio degree-error verification."
     },
     {
+      "path": "animation/13_weapon_grip_and_wrist_limits.md",
+      "category": "animation",
+      "title": "Weapon Grip Geometry & Wrist Limits (R15)",
+      "bytes": 2851,
+      "sha256": "23e84f0e1263f91c5ae0dc03922b88153f7d26717578c805ec859ab2dd35cadc",
+      "keywords": [
+        "weapon",
+        "sword",
+        "grip",
+        "tool",
+        "wrist",
+        "rightgripattachment",
+        "combat",
+        "animation",
+        "r15"
+      ],
+      "summary": "Exact R15 RightGripAttachment math, Handle +Y/-Z blade orientation, Tool.Grip 30-degree tilt, wrist anatomical ranges, and 25-75 deg combat key rules."
+    },
+    {
       "path": "sfx/01_sfx_principles_layering.md",
       "category": "sfx",
       "title": "SFX Principles, Layering & Mixing (`Sound` / `SoundGroup`)",
@@ -919,6 +957,25 @@
       "summary": "Use for a rigid R6 outfit, hair or armor that intersects limbs during play. Establish the target avatar's actual proportions and neutral pose. Preserve its "
     },
     {
+      "path": "modelling/13_reference_trace_and_cylinder_axes.md",
+      "category": "modelling",
+      "title": "Reference-Matched Block Builds & Axis Conversion",
+      "bytes": 2961,
+      "sha256": "e567a28ba002688af0bc269f3365f4e604114c41b5f411c943d8c6577803b2d1",
+      "keywords": [
+        "trace",
+        "reference",
+        "cylinder",
+        "blender",
+        "axis",
+        "iou",
+        "color",
+        "median",
+        "modelling"
+      ],
+      "summary": "Blender-to-Roblox Cylinder X/Z axis conversion, M/V/I/X evidence tags, per-channel median color matching, flat vs smooth normal check, and silhouette verification gates."
+    },
+    {
       "path": "building/01_modular_grid_architecture.md",
       "category": "building",
       "title": "Modular Grid Architecture (Roblox Building)",
@@ -1004,6 +1061,26 @@
         "validation"
       ],
       "summary": "Use for generated rooms, obstacle courses, dungeons or terrain routes. Define a playable contract before scattering details."
+    },
+    {
+      "path": "building/07_architecture_soffit_curves_and_zfight.md",
+      "category": "building",
+      "title": "Stylized Architecture, Soffits & Perspective Traps",
+      "bytes": 2846,
+      "sha256": "8b4d26c318f8ba92ff16740f777413e623b8c205a1fe897f8ac8e93947f1d1e5",
+      "keywords": [
+        "architecture",
+        "roof",
+        "soffit",
+        "sori",
+        "eave",
+        "zfight",
+        "shrine",
+        "temple",
+        "perspective",
+        "building"
+      ],
+      "summary": "+1 cm base slab z-fight offset, thick roof mass with flatter soffit, concave gable sag and sori upsweep formulas, rear-side closure, and perspective camera traps."
     },
     {
       "path": "map_lighting/01_lighting_golden_day.md",
@@ -1132,6 +1209,26 @@
         "startup"
       ],
       "summary": "Use for intermittent startup hangs, duplicate listeners or a client that joins before the game is ready."
+    },
+    {
+      "path": "scripting/06_engine_limits_and_2026_renames.md",
+      "category": "scripting",
+      "title": "Engine Limits, Quotas & 2025-2026 API Renames",
+      "bytes": 2556,
+      "sha256": "1adf9a64029b6caddb8e75b5c340a1a76082a557fba1f1296f6504263de14e24",
+      "keywords": [
+        "limits",
+        "quotas",
+        "datastore",
+        "memorystore",
+        "messagingservice",
+        "renames",
+        "deprecated",
+        "async",
+        "2026",
+        "scripting"
+      ],
+      "summary": "Verified Roblox quotas (DataStore, MemoryStore, Messaging, Http, Remotes, ParticleEmitter, Audio, Mesh, Terrain) and 2025-2026 ...Async/Teleport/TextChat/Subscription renames."
     },
     {
       "path": "ai_gameplay/01_npc_fsm_pathfinding.md",

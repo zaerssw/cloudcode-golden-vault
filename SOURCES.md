@@ -102,3 +102,10 @@ These are original, compact implementation notes. The links identify the specifi
 ## Animation verification · 2.1.2
 
 - Local `janim-v2-beta.skill` (distilled notes only, no video/Python/MediaPipe pipeline bundled) — informs `animation/12_anim_loop_and_verify.md` (FK rebuild invariant `child = parent * C0 * Transform * C1:Inverse()`, cubic Hermite velocity-matched loop closing, dual `Motor6D`/`AnimationConstraint` angle verification snippet) and optional read-only helper `tools/roblox_helpers/dump_rig.luau`.
+
+## Engine limits, grips, architecture & icons · 2.2.0
+
+- [LihFolk Vault V2 (v2.5.0)](https://github.com/lihfolk-cy/v2-vault/releases/tag/v2.5.0) (**CC BY 4.0**, https://creativecommons.org/licenses/by/4.0/) — distilled into `scripting/06_engine_limits_and_2026_renames.md` (Creator Hub quotas & 2025–2026 API renames verified 2026-10-29) and `animation/13_weapon_grip_and_wrist_limits.md` (R15 `RightGripAttachment`, `Tool.Grip`, wrist physiological limits & blade-direction rules). No binary asset pack bundled.
+- Local `trace-build` methodology (distilled, no external links/prompts) — informs `modelling/13_reference_trace_and_cylinder_axes.md` (Blender↔Roblox `Cylinder` X/Z axis conversion, `M/V/I/X` evidence tags, per-channel median color, smooth/flat normal check, `IoU`/`aspect`/`ΔE` verification discipline).
+- Local `building-expert` (**MIT**) — informs `building/07_architecture_soffit_curves_and_zfight.md` (`+1 cm` floor z-fight offset, flat soffit vs thick roof mass, concave gable sag & `sori` eave upsweep, hidden-side closure & perspective verification traps).
+- `ui/15_icon_upload_and_style_rules.md` — original engine-reality summary (Roblox cannot load raw GitHub/local PNGs directly without upload) plus general 32px/64px icon readability guidelines. No proprietary icon images or unverified IDs are bundled.
